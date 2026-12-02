@@ -6,11 +6,6 @@
 
 ## 1. Universal Special Rules (USRs)
 
-### Aberrant
-**Models with this Special Rule must reduce certain Advanced Characteristics, but gain increased combat powers.**
-
-All Models with this Special Rule that do not also have the Command, Champion, Specialist or Sergeant Sub-Types must reduce their Leadership, Willpower, Intelligence and Cool Characteristics by 1, but increase their Strength and Attacks Characteristics by 1. Furthermore, a Unit that includes any Models with this Special Rule and begins the Assault Phase with any Model in that Unit within 12" of an enemy Model must declare a Charge targeting the Unit that includes that enemy Model – even if they cannot reach the Target Unit.
-
 ### Abyssal Darkness
 If this Zone Mortalis Mission Special Rule is in effect, no Line of Sight may be drawn through more than 6" of an area (or areas) defined as having the Abyssal Darkness Special Rule.
 
@@ -29,26 +24,10 @@ All Models in a Unit composed entirely of Models with this Special Rule and the 
 
 If a Melee Attack made for a Weapon or Model with this Special Rule inflicts one or more wounds on a Target Unit, regardless of whether any Damage is inflicted, until the end of the Phase, that Unit is considered to be 'aflame'. If the Controlling Player of a Unit that is aflame is required to make a Leadership Check during that Phase for a Combat that includes that Unit, the value of X on this Special Rule is applied as an additional negative modifier to the Leadership Characteristic being used for that Check.
 
-### Alone and Forgotten
-**A Detachment with this Oath of Moment may only have Command Choices selected for it, but gains bonuses for those Units in Combat.**
-
-A Detachment that has this Oath of Moment may only include Command Choices. All Troops Slots in a Primary or Allied Detachment with this Oath of Moment, or any Auxiliary Detachment attached to such a Detachment, are replaced with Command Slots. However, the only Units that may be chosen to fill Command Slots in a Primary or Allied Detachment with this Oath of Moment, or any Detachments linked to them, are Centurions or Centurions in Terminator Armour.
-
-All Command Choices selected for a Detachment with this Oath of Moment gain +1 to their Base Wounds Characteristic and may add +1 to one of the following Characteristics (each Model may have a different Characteristic selected): Willpower, Cool, or Intelligence
-
-All Centurions and Centurions in Terminator Armour selected as part of a Detachment with this Oath of Moment gain Heedless and To Fight and Die Alone Special Rule:
-
 ### Among the Ranks
 **Models with this Special Rule are deployed and operate individually.**
 
 Although included in an Army as a Unit that includes multiple Models, each Model with this Special Rule is considered to be a separate Unit for all other purposes, including Deployment and the scoring of Victory Points.
-
-### An Eternity of War
-**A Unit that includes Models with this Special Rule may Fall Back in any direction, but can become Routed when not locked in Combat.**
-
-When the Controlling Player of any Unit composed entirely of Models with the Blackshields Trait, and that is part of a Detachment with this Oath of Moment, is called upon to make a Fall Back Move during the Movement Phase, that move may be made in any direction. Models from a Unit affected by this Oath of Moment can be moved into Base Contact with enemy Models as part of a Fall Back Move made during the Movement Phase, and if any Model in such a Unit does so then all Models in that Unit lose the Routed Battlefield Status if they had it.
-
-However, if in the Effects Sub-Phase of the Controlling Player’s End Phase in any Battle Turn after Battle Turn One, a Unit affected by this Oath of Moment is not Locked in Combat, then it must have a Cool Check made for it. If this Check is failed then all Models in the Unit gain the Routed Battlefield Status.
 
 ### Anathema
 **Models with this Special Rule ignore the effects of Psychic Abilities and can only be wounded by a Weapon with the Psychic or Immaterial Trait on a 5+.**
@@ -185,11 +164,6 @@ If the Hit Test is unsuccessful then no Hits are inflicted and the Player making
 
 If any Model from a Unit that is Falling Back ends its move or passes within 2" of any Models from other friendly Units that are under the effect of a Tactical Status that is not the Routed Status, then a Leadership Check must be made for each of those Units in the following Morale Sub-Phase. If the Check made for any of those Units is failed, all Models in that Unit gain the Routed Status.
 
-### Bound in Blood
-**Models subject to this benefit gain positive Modifiers to their Leadership and Cool Characteristics as the Battle progresses.**
-
-Models from this Army subject to the Mutable Tactics Special Rule modify their Leadership and Cool Characteristics by +1 during the second and third Battle Turn, and by +2 during the fourth and any subsequent Battle Turns.
-
 ### Breach Action
 During the Reserves Sub-Phase of their first Player Turn, each Player may change the State of D3 Doorways that are within their Deployment Zone from Closed to Open. Doorways that have their State changed in this manner remain open for the duration of the Battle, and their State may not be changed for any reason.
 
@@ -225,11 +199,6 @@ If the Dark Angels Legion was selected for this Army’s Shattered Legions Trait
 
 ### Clade Operative
 Add three additional Support Force Organisation Slots to the Detachment that includes the Prime Slot with this Prime Advantage. These Force Organisation Slots may only be filled by Units selected from the Divisio Assassinorum Army List. This Prime Advantage may only be selected for a single Force Organisation Slot in an Army’s Primary Detachment.
-
-### Clone
-**Models with this Special Rule must reduce certain Advanced Characteristics, but gain increased resilience.**
-
-All Models with this Special Rule that do not also have the Command, Champion, Specialist or Sergeant Sub-Types must reduce their Leadership, Willpower, Intelligence and Cool Characteristics by 1. Furthermore, a Unit that includes any Models with this Special Rule cannot make Reactions or Advanced Reactions, but gains a Damage Mitigation Test of 5+ – known as a Cloned Resilience Damage Mitigation Roll.
 
 ### Cogitator Terminal
 Any Model that ends its Movement in Base Contact with a Cogitator Terminal may attempt to manipulate it by taking an Interface Test before another Unit is selected to Move, or before the Reactive Player resolves any Reaction that may be triggered by that Movement.
@@ -378,15 +347,6 @@ A Weapon or other attack with this Special Rule may also be used to make attacks
 **Models subject to this benefit can make Volley Attacks with bolters.**
 
 If the Imperial Fists Legion was selected for this Army’s Shattered Legions Trait, when making a Volley Attack for a Model from that Army subject to the Mutable Tactics Special Rule, that Model can make Volley Attacks with a bolter as if it had the Assault Trait.
-
-### Doomed Heroics (X)
-Whenever at least one Unit that includes a majority of Models with this Special Rule is on the winning side of a Combat where one or more of the following was true at the start of the Fight Sub-Phase, then the Controlling Player scores a number of Victory Points equal to the value of X (where there are multiple variants of this Special Rule in a Combat, use only the single highest value of X):
-
- • The total number of Models on the enemy side is more than twice the number of Models on the Blackshields side.
- • The enemy side includes more Models with the Command Trait or any Models with the Paragon Type.
- • The enemy side includes a majority of Models with a higher Weapon Skill Characteristic than the majority of Models on the Blackshields side.
-
-This Oath of Moment may not be selected if the Detachment already has the Reapers of Lives or Spoils of Victory Oaths of Moment.
 
 ### Doorway (X)
 "Doorways may slow the movement of Models if those Models have the Bulky (X) Special Rule."
@@ -600,11 +560,6 @@ Models with this Special Rule gain the Talons of the Emperor Trait. Additionally
 
 The Controlling Player of a Model with this Special Rule treats all Ranged Weapons such a Model has that do not have any variant of the Heavy (X) Special Rule or Ordnance (X) Special Rule as having the Assault Trait.
 
-### In Disgrace all are Equal
-**A Detachment with this Oath of Moment cannot take Command or High Command Choices, but gains bonus Prime Advantages.**
-
-A Detachment with this Oath of Moment may not include any Command or High Command Choices. All other Slots in all Detachments with this Oath of Moment become Prime Slots, but the only Prime Advantage that may be selected for any Slot in this Detachment is Petty Warlord. If a Unit is unable to have Petty Warlord selected for it then it may not have a Prime Advantage selected for it. A Unit that includes any Models with the Vehicle Type may not have a Prime Advantage selected for it.
-
 ### Independent Fire
 **A Model with this Special Rule can shoot at multiple targets at its full Ballistic Skill.**
 
@@ -714,15 +669,6 @@ Add one additional Transport or Heavy Transport Battlefield Role Slot to the Det
 ### Logistical Benefit
 Add one additional Force Organisation Slot to the Detachment that includes the Prime Slot, this Slot may be any Battlefield Role other than High Command, Command, Warlord or Lord of War. This Advantage may only be selected once per Detachment.
 
-### Loot the Dead (X)
-**This Special Rule grants a new option for Units that win a Combat, allowing them to score Victory Points but forcing them to become Pinned.**
-
-When a Unit that is composed entirely of Models with this Special Rule is on the winning side of a Combat, the Loot and Pillage aftermath option may be selected for that Unit as long as all enemy Units involved in that Combat have been destroyed, are Falling Back or have Disengaged. Only one Unit may select this aftermath option per Combat:
-
-Loot and Pillage – A Unit that chooses to Loot and Pillage cannot move or make any attacks as part of this aftermath option, but instead scores Victory Points equal to the value of X attached to the variant of the Loot the Dead (X) Special Rule that the Unit has. Once these Victory Points have been scored, all Models in the Unit for which this aftermath option was selected gain the Pinned Tactical Status
-
-*NR Data authors note - there is currently no definitive ruling on rounding up or down for X values in Special Rules in HH v3.0 and we are not in any position to be making a ruling on that. We will update the values if an FAQ is released to address the subject. In the mean time, we advise discussing it with your opponent before you play.*
-
 ### Lord of Automata
 **This Special Rule allows an Iron Father to be accompanied by a Unit of Battle-automata.**
 
@@ -816,11 +762,6 @@ Models with the Flyer Sub-Type may not be used in Zone Mortalis Missions. If eit
 
 If a Model with this Special Rule is selected to fill a Command Slot in any Detachment in the Crusade Force Organization Chart, then the Controlling Player may select a number of Auxiliary Detachments equal to the value of X in the specific variant of this Special Rule instead of just one.
 
-### Only in Death does Duty End
-**A Unit that includes Models with this Special Rule can have the Routed Status discarded in exchange for taking wounds.**
-
-In the End Phase of the Controlling Player’s Turn, any Unit from a Detachment with this Oath of Moment that includes any Models with the Routed Status may have that Battlefield Status discarded immediately. If the Routed Status is removed from any Model in a Unit due to this Oath of Moment, then that Unit suffers 1D3+1 wounds with a Damage of 1 and an AP of -.
-
 ### Orbital Assault Vehicle *(Source: Horus Heresy - Liber Astartes 3rd Edition, p. 303)*
 **A Model with this Special Rule must Deep Strike.**
 
@@ -858,11 +799,6 @@ Hits, Wounds, or Casualties inflicted upon a Unit as a result of this Special Ru
 **Weapons and other attacks that have the Panic (X) Special Rule have a chance of inflicting the Routed Status on the Target Unit.**
 
 If a Shooting Attack made for a Weapon or Model with this Special Rule inflicts one or more wounds on a Target Unit, regardless of whether any Damage is inflicted, that Target Unit must make a Leadership Check in the Morale Sub-Phase of the same Player Turn. If this Check is failed then all Models in the Unit gain the Routed Status, if the Check is passed then there is no further effect. The value of X attached to this Special Rule is applied as a negative modifier to the Leadership Characteristics of Models in the Target Unit when making Checks caused by an attack with this Special Rule. If the attack includes multiple Weapons with different variations of this Special Rule the modifiers do not stack - use only the greatest modifier.
-
-### Panoply of Old
-**A Unit that includes Models with this Special Rule may make use of Wargear upgrades from a single Legion Armoury.**
-
-For each Detachment with this Oath of Moment, the Controlling Player must select a single Legion Trait. All Units in that Detachment may make use of any Armoury of the Legion Wargear upgrades. This does not include any Rules or options from the chosen Legion’s Rites of War or any Prime Advantages – only options which replace Wargear. For the purposes of selecting Wargear upgrades only, all Models in the Detachment for which this Oath of Moment is selected are considered to have the Faction Trait of Legion chosen as part of this Oath of Moment.
 
 ### Paragon of Battle
 One Model in the Unit selected to fill the Prime Slot that has the Command Sub-Type gains a bonus of +1 to its Attacks, Weapon Skill and Ballistic Skill Characteristics.
@@ -911,11 +847,6 @@ These Precision Hits must form a separate Fire Group or Strike Group. Wound Test
 
 Note that Models Engaged in a Challenge cannot use this Special Rule to allocate Hits to any Model other than the enemy Model that is Engaged in the same Challenge and that any attacks which are made as Snap Shots, or for Weapons or attacks that have either the Blast (X) , Barrage (X), Template or Reaping Blow (X) Special Rules, may never trigger the Precision (X) Special Rule no matter what the result of the Hit Test is.
 
-### Pride is our Armour
-**Any Detachment with this Special Rule must have all Troops Slots in a Primary or Allied Detachment replaced with Elites Slots.**
-
-A Primary or Allied Detachment with this Oath of Moment replaces all Troops Slots with Elites Slots. Furthermore, a Detachment with this Oath of Moment may not include any Troops Choices, including in any Auxiliary or Apex Detachment attached to that Detachment.
-
 ### Psy-Shock *(Source: Legacies of the Age of Darkness: Talons of the Emperor, p. 62)*
 **A Unit containing any Models with the Psyker Trait or Malefic Sub-Type which suffers a wound from a Weapon with this Special Rule also suffers Perils of the Warp.**
 
@@ -942,16 +873,6 @@ Any Hit Tests made in the Assault Phase that target a Unit that includes one or 
 
 ### Reaper of Hosts
 Whilst part of a Unit that is Locked in Combat with one or more enemy Units that outnumbers it, then all Models in that Unit with the Order Exemplars Special Rule modify their Attacks Characteristic by +1.
-
-### Reapers of Lives
-**Units that include mostly Models with this Special Rule score Victory Points when used to destroy enemy Units.**
-
-All Models with the Blackshields Trait in a Detachment with this Oath of Moment lose any variants of the Line (X) or Vanguard (X) Special Rule they may have, and may not thereafter gain any version of Line (X) or Vanguard (X) from any source, and a Unit that includes any Models with this Oath of Moment may not Control or Contest Objectives or score Victory Points from any other Primary or Secondary Objective. Instead the Controlling Player of a Detachment with this Oath of Moment gains D3 Victory Points for each enemy Unit entirely removed as Casualties as part of a Shooting Attack made for any Unit that includes a majority of Models with this Oath of Moment or as part of a Combat which includes any Models with this Oath of Moment under that Player’s Control.
-
-- If the Unit with this Oath of Moment is a Model with the Vehicle Type, only 1 Victory Point is scored instead.
-- If the enemy Unit whose destruction triggers this Special Rule includes any Models with the Expendable (X) Special Rule, then the number of Victory Points scored for this Special Rule is reduced by the value of X on that variant of the Expendable (X) Special Rule, to a minimum of 0.
-
-This Oath of Moment may not be selected if the Detachment already has the Spoils of Victory Oath of Moment.
 
 ### Reaping Blow (X) *(Source: Horus Heresy - Liber Astartes 3rd Edition, p. 307)*
 **If a Model with this Special Rule is outnumbered, it gains extra attacks.**
@@ -1146,25 +1067,6 @@ In some rare cases a Weapon may use a different Template than the standard Flame
 
 An example of this is the use of the Hellstorm Template for certain very large Weapons. In this case the Rule would be expressed as ‘Template (Hellstorm)’ and the attack would be resolved using the Template Special Rule, but placing the larger Hellstorm Template. Weapons with the Template (Hellstorm) Special Rule are considered to have a Range Characteristic of ‘16’ when a Rule requires such weapons to have a numbered Range Characteristic.
 
-### The Blade of the Just
-**A Unit which includes mostly Models with this Special Rule scores additional Victory Points for winning hard combats.**
-
-All Models with the Blackshields Trait in a Detachment that has this Oath of Moment lose all variants of the Line (X) or Vanguard (X) Special Rule and may not thereafter gain any version of Line (X) or Vanguard (X) from any source. Such Models gain the Doomed Heroics (X) Special Rule, with the value of X on Doomed Heroics being equal to twice the value of X on the Special Rule lost. Models with the Blackshields Trait in a Detachment that has this Oath of Moment that do not have the Heedless Special Rule and no variant of either the Line (X) or Vanguard (X) Special Rule gain the Doomed Heroics (3) Special Rule.
-
-### The Broken Helix
-**For each Unit that includes any Models with this Special Rule, the Controlling Player must choose from one of two possible options that grant new Special Rules that replace existing ones.**
-
-A Model with the Blackshields Trait in a Detachment with this Oath of Moment, loses all variants of the following Special Rules and may not thereafter gain any version of Line (X) or Vanguard (X) from any source:
-
-• Fury of the Legion
-• Line (X)
-• Vanguard (X)
-
-Instead, such Models gain one of the following two Special Rules, chosen by the Controlling Player – all Models in a Detachment with this Oath of Moment must have the same Special Rule selected for them:
-
-• Clone
-• Aberrant
-
 ### The Ceiling
 All of Zone Mortalis Missions detailed within this Journal Tactica assume that there is a ceiling over the Battlefield. This affects the Rules by preventing the use of indirect fire weapons and aircraft but also in conjunction with the Rules for Walls, divides the Battlefield into discrete areas. It is usually impractical to represent the ceiling with Terrain, but it is good practice for both Players to confirm prior to selecting Armies for, and playing any of the Zone Mortalis Missions, that they understand how the ceiling impacts gameplay.
 
@@ -1174,11 +1076,6 @@ All of Zone Mortalis Missions detailed within this Journal Tactica assume that t
 When the opposing army includes any Detachment with any variant of the Legiones Astartes Trait, all Models in a Detachment with this Oath gain the Hatred (Legiones Astartes) Special Rule. If the opposing Army includes a Primary Detachment with any variant of the Legiones Astartes Trait, then the effects of the Hatred (X) Special Rule are expanded to include +1 to all Hit Tests made while in a Combat.
 
 However, all Units in a Detachment that include any Models with this Oath of Moment that begin the Assault Phase with any Model in that Unit within 12" of an enemy Model with the Legiones Astartes Trait must declare a Charge targeting the Unit that includes that enemy Model – even if they cannot reach that Unit. Units that are not capable of making a Charge, such as Units that include Models with the Vehicle Type, are not affected by this additional requirement.
-
-### The Flesh is Weak
-**A Model with this Special Rule gains the Automata Type and other Special Rules.**
-
-All Models with the Blackshields Trait and the Infantry Type in a Detachment with this Oath of Moment must replace the Infantry Type with the Automata Type. They also replace the Blackshields Tactica Special Rule, Bastard Sons of Fate, with the Linked Cogitator Units Special Rule.
 
 ### The Legacy of Nikaea
 **Models with this Special Rule and specific Traits gain a Psychic Discipline.**
@@ -1199,35 +1096,6 @@ Models that have lost either the Line (X) or Vanguard (X) Special Rule due to th
 This Oath of Moment may not be selected if the Detachment already has the Reapers of Lives Oath of Moment
 
 *NR Data authors note - there is currently no definitive ruling on rounding up or down for X values in Special Rules in HH v3.0 and we are not in any position to be making a ruling on that. We will update the values if an FAQ is released to address the subject. In the mean time, we advise discussing it with your opponent before you play."*
-
-### The Taint of the Xenos
-**Any Unit that includes Models with this Special Rule may select additional options as part of certain weapons lists.**
-
-When selecting Weapons for Models with the Blackshields Trait in a Detachment with this Oath of Moment, the following Weapons are considered part of the Legion Special Weapons list
-
-- Deathlock +15 Points
-- Doomlock +10 Points
-
-Likewise, the following Weapons are considered part of the Legion Officer Wargear list
-
-- Halo Blade +15 Points
-
-### The Weapons of Desperation
-**A Model with this Special Rule must swap bolters and bolt pistols for other Weapons.**
-
-All Models with the Blackshields Trait in a Detachment with this Oath of Moment must exchange all bolters and bolt pistols for a Weapon from the Weapons of Desperation list shown below (and such bolters and bolt pistols may not be
-exchanged for Weapons from any other lists). All Weapon exchanges required by this Oath of Moment are Free.
-
-Weapons of Desperation
-• Reclaimed melee weapon*
-• Reclaimed autogun
-• Reclaimed autopistol
-• Reclaimed lasgun
-• Reclaimed laspistol
-• Reclaimed shotgun
-• Reclaimed heavy stubber*
-
-*In any Unit only one Model in every three may select this option
 
 ### Third-Line
 **Models with this Special Rule lose a Hull Point when they suffer a Glancing Hit.**

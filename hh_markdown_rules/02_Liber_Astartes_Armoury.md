@@ -238,7 +238,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Power scythe** *(Source: Horus Heresy - Liber Hereticus 3rd Edition, p. 201)* | -1 | A | +1 | 3 | 1 | Reaping Blow (2), Breaching (5+) | Power |
 | **Power sword** *(Source: Legacies of the Age of Darkness: The Imperialis Militia, p. 57)* | I | A | S | 3 | 1 | Breaching (6+) | Power |
 | **Razorclaw** | I | A | S | 3 | 1 | Rending (6+), Breaching (6+), Phage (WP) | Immaterial |
-| **Reclaimed melee weapon** | -1 | A | +1 | 5 | 1 | Rending (6+) | - |
 | **Saturnine concussion hammer** | -3 | A | x2 | 2 | 3 | Critical Hit (6+) | Power |
 | **Saturnine disruption fist** | -2 | A | +2 | 2 | 3 | - | Power |
 | **Saturnine war axe** | I | A | +1 | 2 | 2 | Reaping Blow (2) | Power |
@@ -440,12 +439,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Rad Missile** | 24 | 2 | 4 | 3 | 1 | Poisoned (2+), Phage (T) | Assault, Rad |
 | **Rad grenades** *(Source: Legacies of the Age of Darkness: The Imperialis Militia, p. 55)* | 8 | 1 | 4 | 3 | 1 | Poisoned (2+), Phage (T) | Rad |
 | **Reaper autocannon** | 36 | 2 | 6 | 4 | 2 | Breaching (6+), Heavy (FP) | Auto |
-| **Reclaimed Shotgun** | 12 | 2 | 4 | - | 1 | Stun (0) | Auto, Assault |
-| **Reclaimed autogun** | 18 | 3 | 3 | - | 1 | Pistol | Auto, Assault |
-| **Reclaimed autopistol** | 9 | 3 | 3 | - | 1 | Pistol | Auto, Assault |
-| **Reclaimed heavy stubber** | 36 | 5 | 4 | - | 1 | Suppressive (0) | Auto, Assault |
-| **Reclaimed lasgun** | 24 | 2 | 3 | 6 | 1 | Pistol | Las, Assault |
-| **Reclaimed laspistol** | 12 | 2 | 3 | 6 | 1 | Pistol | Las, Assault |
 | **Ripper gun** *(Source: Legacies of the Age of Darkness: The Imperialis Militia, p. 51)* | 12 | 4 | 5 | - | 1 | Shred (6+) | Assault, Auto |
 | **Rotary missile launcher** | 48 | 3 | 8 | 2 | 2 | - | Missile |
 | **Rotor cannon** *(Source: Legacies of the Age of Darkness: The Imperialis Militia, p. 51)* | 24 | 3 | 3 | - | 1 | Heavy (FP), Suppressive (1) | Auto |
@@ -512,14 +505,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Apothecary** | Infantry (Specialist) | 7 | 4 | 4 | 4 | 4 | 2 | 4 | 2 | 7 | 7 | 7 | 8 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Medic (4+), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Medic (4+), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Narthecium, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Narthecium
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -536,24 +527,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sergeant Melee Weapons (no chainsword)] **Forge-crafted power fist**: +25 pts
 * [Legion Sergeant Melee Weapons (no chainsword)] **Forge-crafted thunder hammer**: +25 pts
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -570,12 +543,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -600,30 +567,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Araknae Quad Accelerator Platform** | Vehicle | - | 4 | 12 | 12 | 12 | 5 | - |  |
 
-**Base Special Rules:** Breaching (6+), Doomed Heroics (X), Explodes (4+), Gun Emplacement, Rapid Tracking, Skyfire
+**Base Special Rules:** Breaching (6+), Explodes (4+), Gun Emplacement, Rapid Tracking, Skyfire
 
 **Default Wargear (Included in Base Cost):** Atomantic Pavise, Quad accelerator autocannon
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -643,14 +592,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Armistos** | Infantry (Command) | 7 | 4 | 5 | 4 | 4 | 3 | 5 | 3 | 9 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Implacable Advance, Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Implacable Advance, Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Augury scanner, Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Augury scanner, Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Heavy Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Heavy Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Heavy Weapons] **Missile launcher**: +15 pts — *Grants: Missile launcher (Flak), Missile launcher (Krak), Missile launcher (Frag), Heavy RS (Frag)*
@@ -671,24 +618,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sergeant Melee Weapons (no chainsword)] **Forge-crafted thunder hammer**: +25 pts
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -705,12 +634,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -730,8 +653,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | Name | Type | M | BS | Front Armour | Side Armour | Rear Armour | HP | Transport Capacity | Access Points |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Arquitor Bombard** | Vehicle | 8 | 4 | 13 | 12 | 10 | 6 | - |  |
-
-**Base Special Rules:** Doomed Heroics (X)
 
 #### Equipment Options & Paid Upgrades
 * **Hunter-killer missile**: +5 pts (max 1) — *Grants: Armourbane, Limited (1)*
@@ -753,26 +674,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Main weapon] **Morbus bombard**: 0 pts — *Grants: Morbus bombard (HE shell), Blast (5"), Breaching (6+) (HE shell), Ordnance (D) (HE shell)*
 * [Main weapon] **Graviton-charge cannon**: +15 pts — *Grants: Breaching (6+), Shock (Pinned), Blast (5"), Pinning (3)*
 * [Main weapon] **Spicula rocket system**: +15 pts — *Grants: Blast (7"), Barrage (2), Suppressive (1)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -794,14 +695,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Assault Legionary** | Infantry (Antigrav) | 12 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 7 | 7 | 7 | 7 | 3+ | - |
 | **Assault Sergeant** | Infantry (Sergeant, Antigrav) | 12 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 8 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Bulky (2), Clone, Deep Strike, Detonation, Doomed Heroics (X), Loot the Dead (X), Pistol, Shred (6+), Vanguard (2)
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Pistol, Shred (6+), Vanguard (2)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [1-5 may exchange Chainsword for:] **Charnabal sabre**: +5 pts — *Grants: Duellist's Edge (1), Breaching (6+)*
 * [1-5 may exchange Chainsword for:] **Heavy chainsword**: +5 pts — *Grants: Shred (6+)*
 * [2-5 can exchange their Chainsword & Bolt Pistol/Combat Shield for:] **Heavy chainaxe**: +5 pts (max 1) — *Grants: Shred (6+)*
@@ -829,24 +728,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolt pistol for] **Combat shield**: 0 pts (max 0)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts (max 1) — *Grants: Pistol, Rending (6+)*
 * [Melee] **Chainaxe**: 0 pts — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -864,13 +745,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Legionary**: +12 pts (max 19)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -890,7 +765,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Attack Bike** | Cavalry | 14 | 4 | 4 | 4 | 4 | 3 | 4 | 2 | 7 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Bulky (3), Detonation, Doomed Heroics (X), Firestorm, Firing Protocols (2), Heavy (FP), Implacable Advance, Pistol
+**Base Special Rules:** Blast (3"), Bulky (3), Detonation, Firestorm, Firing Protocols (2), Heavy (FP), Implacable Advance, Pistol
 
 **Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Heavy bolter, Krak grenades, Twin bolter
 
@@ -900,32 +775,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [Melee] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [Melee] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Attack Bike**: +45 pts (max 5)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -946,14 +801,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Command and Control Legionary** | Infantry | 7 | 4 | 4 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 8 | 3+ | - |
 
-**Base Special Rules:** Battlefield Coordinators, Blast (3"), Detonation, Doomed Heroics (X), Pistol, Support Unit (2)
+**Base Special Rules:** Battlefield Coordinators, Blast (3"), Detonation, Pistol, Support Unit (2)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Special Weapons] **Flamer**: +5 pts — *Grants: Template, Panic (1)*
 * [Legion Special Weapons] **Volkite charger**: +5 pts — *Grants: Deflagrate (5)*
 * [Legion Special Weapons] **Doomlock**: +10 pts (max 0) — *Grants: Overload (2), Shred (6+), Pistol*
@@ -967,24 +820,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Special Weapons] **Plasma repeater**: +15 pts — *Grants: Plasma repeater (Maximal), Plasma repeater (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Special Weapons] **Æther-fire blaster**: +15 pts — *Grants: Breaching (6+)*
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One may exchange bolter for:] **Asphyx bolter**: +3 pts — *Grants: Rending (6+)*
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
@@ -992,12 +827,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1023,15 +852,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Breacher Sergeant** | Infantry (Sergeant, Heavy) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 8 | 7 | 7 | 7 | 3+ | 5+ |
 | **Breacher Legionary** | Infantry (Heavy) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 7 | 7 | 7 | 7 | 3+ | 5+ |
 
-**Base Special Rules:** Aberrant, Blast (3"), Clone, Detonation, Doomed Heroics (X), Line (1), Loot the Dead (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Line (1), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Boarding shield, Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Boarding shield, Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Breacher Charges**: +10 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [1 in 5 may exchange Bolter for:] **Graviton gun**: +10 pts — *Grants: Blast (3"), Breaching (6+), Shock (Pinned), Pinning (1)*
 * [1 in 5 may exchange Bolter for:] **Lascutter**: +10 pts — *Grants: Lascutter (Ranged), Lascutter (Melee), Ordnance (D), Armourbane*
 * [Bolter] **Asphyx bolter**: +3 pts — *Grants: Rending (6+)*
@@ -1064,24 +891,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange Bolter for:] **Asphyx bolter**: +3 pts — *Grants: Rending (6+)*
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Breacher Charges**: +10 pts (max 1)
 * [Options] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Options] **Vexilla**: +10 pts (max 1)
@@ -1101,13 +910,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Legionary**: +12 pts (max 19)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1133,30 +936,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Caestus Assault Ram** | Vehicle (Transport, Flyer) | 18 | 4 | 13 | 13 | 13 | 7 | 16 | If this Model does not have a base, it is considered to have Access Points on all Facings. |
 
-**Base Special Rules:** Assault Vehicle, Blast (5") (Frag), Doomed Heroics (X), Heavy (D) (Krak & Flak), Heavy (RS), Heavy RS (Frag), Melta (12), Skyfire (Flak)
+**Base Special Rules:** Assault Vehicle, Blast (5") (Frag), Heavy (D) (Krak & Flak), Heavy (RS), Heavy RS (Frag), Melta (12), Skyfire (Flak)
 
 **Default Wargear (Included in Base Cost):** Cyclone missile launcher, Magna-melta cannon
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1225,7 +1010,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Castra Ferrum Dreadnought** | Walker (Heavy) | 6 | 4 | 4 | 6 | 6 | 5 | 3 | 3 | 12 | 10 | 7 | 5 | 2+ | 5+ |
 
-**Base Special Rules:** Bulky (5), Doomed Heroics (X), Implacable Advance
+**Base Special Rules:** Bulky (5), Implacable Advance
 
 **Default Wargear (Included in Base Cost):** Combi-bolter
 
@@ -1253,24 +1038,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [2) Weapon Option 2] **Twin lascannon**: +15 pts — *Grants: Heavy (D), Armourbane*
 * [3) May replace an in-built combi-bolter with one of the following:] **Heavy flamer**: +5 pts — *Grants: Template, Panic (1)*
 * [3) May replace an in-built combi-bolter with one of the following:] **Meltagun**: +15 pts — *Grants: Melta (6)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Paired Weapons] **Paired Gravis chainfists**: +5 pts (max 1) — *Grants: Shred (6+), Armourbane*
 * [Paired Weapons] **Paired Gravis power fists**: +5 pts (max 1) — *Grants: Paired Gravis power fist*
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
@@ -1300,7 +1067,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Cataphractii Chosen** | Infantry (Heavy) | 6 | 5 | 4 | 4 | 5 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 | **Cataphractii Chosen Champion** | Infantry (Champion, Sergeant, Heavy) | 6 | 5 | 4 | 4 | 5 | 2 | 4 | 4 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Deflagrate (5), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Deflagrate (5), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Volkite charger
 
@@ -1324,24 +1091,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
 * [May exchange volkite charger for:] **Combi-bolter**: 0 pts
 * [May exchange volkite charger for:] **Legion standard**: +20 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -1359,8 +1108,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Cataphractii Chosen**: +40 pts (max 11)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -1378,7 +1125,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Cataphractii Terminator** | Infantry (Heavy) | 6 | 4 | 4 | 4 | 5 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 | **Cataphractii Terminator Sergeant** | Infantry (Sergeant, Heavy) | 6 | 4 | 4 | 4 | 5 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 
-**Base Special Rules:** Aberrant, Bulky (2), Clone, Deflagrate (5), Doomed Heroics (X), Implacable Advance, Loot the Dead (X), Slow and Purposeful, Vanguard (3)
+**Base Special Rules:** Bulky (2), Deflagrate (5), Implacable Advance, Slow and Purposeful, Vanguard (3)
 
 **Default Wargear (Included in Base Cost):** Volkite charger
 
@@ -1401,24 +1148,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
 * [May exchange volkite charger for:] **Combi-bolter**: 0 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One in Five may take] **Heavy flamer**: +5 pts — *Grants: Template, Panic (1)*
 * [One in Five may take] **Plasma blaster**: +10 pts — *Grants: Plasma blaster (Sustained), Plasma blaster (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [One in Five may take] **Reaper autocannon**: +15 pts — *Grants: Heavy (FP), Breaching (6+)*
@@ -1439,8 +1168,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Cataphractii Terminator**: +30 pts (max 11)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -1457,17 +1184,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Centurion** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Heavy (FP), Heedless, Officer of the Line (2), Pistol, To Fight and Die Alone
+**Base Special Rules:** Blast (3"), Detonation, Heavy (FP), Heedless, Officer of the Line (2), Pistol, To Fight and Die Alone
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Heavy bolter, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Heavy bolter, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * **Cyber-familiar**: +10 pts (max 1)
 * **Vexilla**: +10 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Heavy Weapons] **Autocannon**: 0 pts — *Grants: Heavy (FP), Breaching (6+)*
 * [Jump Pack] **Jump Pack**: +20 pts (max 1) — *Grants: Bulky (2), Deep Strike*
 * [Jump Pack] **Corvid Pattern Jump Pack**: +30 pts (max 1) — *Grants: Bulky (3)*
@@ -1508,24 +1233,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Asphyx bolter**: +3 pts — *Grants: Rending (6+)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +20 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Orders of the Hekatonystika] **Augurs of Weakness**: 0 pts (max 1) — *Grants: Armourbane*
 * [Orders of the Hekatonystika] **Breakers of Witches**: 0 pts (max 1)
@@ -1549,12 +1256,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1575,14 +1276,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Veteran Champion** | Infantry (Champion, Sergeant) | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 | **Veteran** | Infantry | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Any model in this Unit may have their bolter and bolt pistol exchanged for one pair of lightning claws:] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
@@ -1641,24 +1340,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Disintegrator rifle**: +5 pts — *Grants: Overload (1)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One Veteran in the unit may have:] **Vexilla**: +10 pts (max 1)
 * [One Veteran in the unit may have:] **Company standard**: +20 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
@@ -1677,13 +1358,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Veteran**: +15 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1703,7 +1378,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Saturnine Centurion** | Infantry (Command, Heavy) | 5 | 5 | 5 | 4 | 6 | 5 | 4 | 3 | 9 | 8 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Barrage (1), Blast (3"), Breaching (5+) (Maximal), Breaching (6+) (Sustained), Bulky (4), Doomed Heroics (X), Explodes (6+), Implacable Advance, Overload (2) (Maximal), Slow and Purposeful
+**Base Special Rules:** Barrage (1), Blast (3"), Breaching (5+) (Maximal), Breaching (6+) (Sustained), Bulky (4), Explodes (6+), Implacable Advance, Overload (2) (Maximal), Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Occulix targeting auspex, Plasma bombard, Saturnine Teleport Synchroniser, Thermal Diffraction Field
 
@@ -1714,32 +1389,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Hand #2] **Saturnine disruption fist**: 0 pts (max 1)
 * [Hand #2] **Twin heavy disintegrator**: +10 pts — *Grants: Overload (2) (Maximal)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1761,7 +1416,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Centurion** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | 8 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Heedless, Implacable Advance, Officer of the Line (2), Skill Unmatched, Slow and Purposeful, To Fight and Die Alone
+**Base Special Rules:** Bulky (2), Heedless, Implacable Advance, Officer of the Line (2), Skill Unmatched, Slow and Purposeful, To Fight and Die Alone
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
@@ -1781,24 +1436,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
 * [May exchange combi-bolter for:] **Volkite charger**: 0 pts — *Grants: Deflagrate (5)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +5 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Orders of the Hekatonystika] **Augurs of Weakness**: 0 pts (max 1) — *Grants: Armourbane*
 * [Orders of the Hekatonystika] **Breakers of Witches**: 0 pts (max 1)
@@ -1822,8 +1459,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 
@@ -1862,26 +1497,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sponson Weapons] **Heavy Flamers**: 0 pts — *Grants: Heavy flamer, Template, Panic (1)*
 * [Legion Sponson Weapons] **Volkite Culverin**: +10 pts — *Grants: Deflagrate (6), Heavy (FP)*
 * [Legion Sponson Weapons] **Lascannon**: +20 pts — *Grants: Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1902,15 +1517,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Chaplain** | Infantry (Command) | 7 | 5 | 4 | 4 | 4 | 3 | 5 | 4 | 9 | 10 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (6+), Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Breaching (6+), Detonation, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Crozius arcanum, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Crozius arcanum, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -1920,36 +1533,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -1969,7 +1558,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Chaplain** | Infantry (Command, Heavy) | 6 | 5 | 4 | 4 | 5 | 4 | 5 | 4 | 9 | 10 | 8 | 7 | 2+ | 4+ |
 
-**Base Special Rules:** Breaching (6+), Bulky (2), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Breaching (6+), Bulky (2), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Crozius arcanum
 
@@ -1984,32 +1573,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-plasma**: +10 pts — *Grants: Bolter (Primary), Plasma gun (Secondary), Combi, Limited (1)*
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Combi-bolter**: 0 pts (max 1)
@@ -2029,14 +1598,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Chaplain with Jump Pack** | Infantry (Command, Antigrav) | 12 | 5 | 4 | 4 | 4 | 3 | 5 | 4 | 9 | 10 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (6+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Breaching (6+), Bulky (2), Deep Strike, Detonation, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Crozius arcanum, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Crozius arcanum, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -2045,38 +1612,14 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Inferno Pistol**: +10 pts — *Grants: Melta (3), Pistol*
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2096,7 +1639,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Contemptor Dreadnought** | Walker | 8 | 4 | 4 | 7 | 7 | 6 | 4 | 4 | 12 | 10 | 7 | 5 | 2+ | 5+ |
 
-**Base Special Rules:** Bulky (6), Doomed Heroics (X), Explodes (5+), Implacable Advance
+**Base Special Rules:** Bulky (6), Explodes (5+), Implacable Advance
 
 **Default Wargear (Included in Base Cost):** Combi-bolter
 
@@ -2127,24 +1670,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [3) May replace an in-built combi-bolter with one of the following:] **Graviton gun**: +10 pts — *Grants: Blast (3"), Breaching (6+), Shock (Pinned), Pinning (1)*
 * [3) May replace an in-built combi-bolter with one of the following:] **Plasma blaster**: +10 pts — *Grants: Plasma blaster (Sustained), Plasma blaster (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [3) May replace an in-built combi-bolter with one of the following:] **Meltagun**: +15 pts — *Grants: Melta (6)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Paired Weapons] **Paired Gravis chainfists**: +5 pts (max 1) — *Grants: Shred (6+), Armourbane*
 * [Paired Weapons] **Paired Gravis power fists**: +5 pts (max 1) — *Grants: Paired Gravis power fist*
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
@@ -2195,14 +1720,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Damocles Command Rhino** | Vehicle (Transport) | 12 | 4 | 12 | 11 | 10 | 5 | 6 | This Model has Access Points on both Side Facings and the Rear Facing. |
 
-**Base Special Rules:** Auto-Repair (4+), Doomed Heroics (X), Light Transport, Mobile Command Vehicle, Pistol
+**Base Special Rules:** Auto-Repair (4+), Light Transport, Mobile Command Vehicle
 
-**Default Wargear (Included in Base Cost):** Bolter, Command vox relay, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolter, Command vox relay
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pintle Weapons] **Combi-bolter**: +5 pts
 * [Legion Pintle Weapons] **Havoc launcher**: +5 pts — *Grants: Blast (3"), Stun (1)*
 * [Legion Pintle Weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -2214,32 +1737,8 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [May take any of the following:] **Searchlight**: +5 pts (max 1)
 * [May take any of the following:] **Hunter-killer missile**: +10 pts (max 1) — *Grants: Armourbane, Limited (1)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Pintle #2] **Asphyx bolter**: +3 pts (max 1) — *Grants: Rending (6+)*
 * [Pintle #2] **Combi-bolter**: +5 pts
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2264,29 +1763,9 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Deathstorm Drop Pod** | Vehicle | - | 2 | 12 | 12 | 12 | 4 | - |  |
 
-**Base Special Rules:** Deathstorm, Doomed Heroics (X), Impact Reactive Doors, Orbital Assault Vehicle, Pinning (1)
+**Base Special Rules:** Deathstorm, Impact Reactive Doors, Orbital Assault Vehicle, Pinning (1)
 
 **Default Wargear (Included in Base Cost):** Deathstorm missile launcher
-
-#### Equipment Options & Paid Upgrades
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2302,14 +1781,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Delegatus** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Consul-Delegatus, Deep Strike, Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Consul-Delegatus, Deep Strike, Detonation
 
-**Default Wargear (Included in Base Cost):** Bolter, Frag grenades, Krak grenades, One Apex Detachment, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolter, Frag grenades, Krak grenades, One Apex Detachment
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [High Command Detachment Choice] **One Auxiliary Detachment**: 0 pts (max 1)
 * [High Command Detachment Choice] **Two Tank Detachments**: 0 pts (max 1)
 * [Jump Pack] **Jump Pack**: +20 pts (max 1) — *Grants: Bulky (2), Deep Strike*
@@ -2345,24 +1822,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted power fist**: +25 pts (max 1)
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -2379,8 +1838,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its bolter and bolt pistol exchanged for] **Pair of lightning claws**: +20 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
@@ -2390,10 +1847,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Model with a bolter may have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [This Model with a bolter may have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2413,7 +1866,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Delegatus** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | 8 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** One Apex Detachment
 
@@ -2436,24 +1889,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Thunder hammer**: +10 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -2470,8 +1905,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter and power weapon exchanged for] **Pair of lightning claws**: +5 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
@@ -2492,7 +1925,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Deredeo Dreadnought** | Walker (Heavy) | 7 | 4 | 4 | 6 | 7 | 6 | 4 | 2 | 12 | 10 | 7 | 5 | 2+ | 5+ |
 
-**Base Special Rules:** Barrage (1), Blast (3"), Breaching (5+), Bulky (7), Doomed Heroics (X), Explodes (5+), Heavy (FP), Rapid Tracking, Skyfire
+**Base Special Rules:** Barrage (1), Blast (3"), Breaching (5+), Bulky (7), Explodes (5+), Heavy (FP), Rapid Tracking, Skyfire
 
 **Default Wargear (Included in Base Cost):** Aiolos missile launcher, Anvillus autocannon battery, Twin heavy bolter
 
@@ -2503,24 +1936,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange anvilus autocannon battery] **Volkite falconet**: 0 pts — *Grants: Deflagrate (7), Pinning (2)*
 * [May exchange it's Aiolos missile launcher for;] **Boreas air defence missile**: 0 pts — *Grants: Limited (1), Skyfire, Rapid Tracking*
 * [May exchange it's twin heavy bolter for:] **Twin heavy flamer**: 0 pts — *Grants: Template, Panic (2)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -2548,15 +1963,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Despoiler Legionary** | Infantry | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 7 | 7 | 7 | 7 | 3+ | - |
 | **Despoiler Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 8 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Clone, Detonation, Doomed Heroics (X), Line (2), Loot the Dead (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Line (2), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [1-5 may exchange Chainsword for:] **Charnabal sabre**: +5 pts — *Grants: Duellist's Edge (1), Breaching (6+)*
 * [1-5 may exchange Chainsword for:] **Heavy chainsword**: +5 pts — *Grants: Shred (6+)*
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
@@ -2579,24 +1992,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [Melee] **Chainaxe**: 0 pts — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Options] **Vexilla**: +10 pts (max 1)
 * [Pistol] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
@@ -2617,13 +2012,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Legionary**: +10 pts (max 19)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2644,14 +2033,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Assault Destroyer** | Infantry (Antigrav) | 12 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 7 | 8 | 7 | 7 | 3+ | - |
 | **Assault Destroyer Sergeant** | Infantry (Sergeant, Antigrav) | 12 | 4 | 4 | 4 | 4 | 1 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Bitter Duty, Blast (3"), Bulky (2), Clone, Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Loot the Dead (X), Phage (T), Pistol, Poisoned (2+), Shred (6+), Vanguard (2)
+**Base Special Rules:** Bitter Duty, Blast (3"), Bulky (2), Deep Strike, Detonation, Firestorm, Phage (T), Pistol, Poisoned (2+), Shred (6+), Vanguard (2)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Rad grenades, Reclaimed autogun, Two bolt pistols
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Rad grenades, Two bolt pistols
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [For every five Models in this Unit, one Assault Destroyer in this Unit may have its chainsword exchanged for one of the following:] **Charnabal sabre**: +5 pts (max 1) — *Grants: Duellist's Edge (1), Breaching (6+)*
 * [For every five Models in this Unit, one Mortalis Destroyer in this Unit may have it's weapons exchanged for:] **One Bolt pistol and a Plasma pistol**: +5 pts (max 1) — *Grants: Plasma pistol, Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained)*
 * [For every five Models in this Unit, one Mortalis Destroyer in this Unit may have it's weapons exchanged for:] **One Bolt Pistol and a Destroyer Missile Launcher**: +15 pts (max 1) — *Grants: Destroyer Missile Launcher, Rad Missile, Poisoned (2+), Phage (T)*
@@ -2673,24 +2060,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have melta bombs selected for it for +10 Points.] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [May have phosphex bombs selected for it for +10 Points.] **Phosphex bombs**: +10 pts (max 1) — *Grants: Blast (3"), Poisoned (3+), Breaching (5+), Panic (3)*
 * [Melee] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -2707,13 +2076,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Assault Destroyer**: +18 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2756,28 +2119,10 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Dreadclaw Drop Pod** | Vehicle (Flyer, Transport) | 15 | 4 | 12 | 12 | 12 | 5 | 12 | This Model has Access Points on all Facings |
 
-**Base Special Rules:** Doomed Heroics (X), Drop Transport
+**Base Special Rules:** Drop Transport
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2793,28 +2138,10 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Dreadnought Drop Pod** | Vehicle (Transport) | - | 2 | 12 | 12 | 12 | 5 | 7 | This Model has Access Points on all Facings |
 
-**Base Special Rules:** Doomed Heroics (X), Dreadnought Transport, Impact Reactive Doors, Orbital Assault Vehicle
+**Base Special Rules:** Dreadnought Transport, Impact Reactive Doors, Orbital Assault Vehicle
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2830,30 +2157,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Drop Pod** | Vehicle (Transport) | - | 2 | 12 | 12 | 12 | 4 | 10 | This Model has Access Points on all Facings |
 
-**Base Special Rules:** Doomed Heroics (X), Impact Reactive Doors, Light Transport, Orbital Assault Vehicle
+**Base Special Rules:** Impact Reactive Doors, Light Transport, Orbital Assault Vehicle
 
 **Default Wargear (Included in Base Cost):** Combi-bolter
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2869,7 +2178,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Esoterist** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 7 | 8 | 10 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Anathemata Discipline, Blast (3"), Breaching (3+), Detonation, Doomed Heroics (X), Fear (1), Force (D), Pistol, Shred (5+)
+**Base Special Rules:** Anathemata Discipline, Blast (3"), Breaching (3+), Detonation, Fear (1), Force (D), Pistol, Shred (5+)
 
 **Default Wargear (Included in Base Cost):** Anathemata, Archeotech pistol, Force sword, Frag grenades, Krak grenades
 
@@ -2879,32 +2188,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Force Weapon] **Force maul**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force staff**: 0 pts — *Grants: Force (D)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -2934,7 +2223,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Esoterist** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 7 | 8 | 10 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Fear (1), Force (D), Implacable Advance, Shred (5+), Slow and Purposeful
+**Base Special Rules:** Bulky (2), Fear (1), Force (D), Implacable Advance, Shred (5+), Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Anathemata, Force sword
 
@@ -2952,32 +2241,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-plasma**: +10 pts — *Grants: Bolter (Primary), Plasma gun (Secondary), Combi, Limited (1)*
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Combi-bolter**: 0 pts (max 1)
@@ -3007,7 +2276,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Esoterist with Jump Pack** | Infantry (Command, Antigrav) | 12 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 7 | 8 | 10 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Anathemata Discipline, Blast (3"), Breaching (3+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Fear (1), Force (D), Pistol, Shred (5+)
+**Base Special Rules:** Anathemata Discipline, Blast (3"), Breaching (3+), Bulky (2), Deep Strike, Detonation, Fear (1), Force (D), Pistol, Shred (5+)
 
 **Default Wargear (Included in Base Cost):** Anathemata, Archeotech pistol, Force sword, Frag grenades, Krak grenades
 
@@ -3017,32 +2286,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Force Weapon] **Force maul**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force staff**: 0 pts — *Grants: Force (D)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3092,26 +2341,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted Gravis heavy bolter batteries**: 0 pts — *Grants: Gravis heavy bolter battery, Suppressive (2)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted laser destroyers**: 0 pts — *Grants: Laser destroyer, Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3153,26 +2382,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted Gravis heavy bolter batteries**: 0 pts — *Grants: Gravis heavy bolter battery, Suppressive (2)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted laser destroyers**: 0 pts — *Grants: Laser destroyer, Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3193,31 +2402,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Fire Raptor** | Vehicle (Stable, Flyer) | 18 | 4 | 12 | 12 | 12 | 6 | - |  |
 
-**Base Special Rules:** Armourbane, Doomed Heroics (X), Limited (1), Suppressive (2)
+**Base Special Rules:** Armourbane, Limited (1), Suppressive (2)
 
 **Default Wargear (Included in Base Cost):** Gravis heavy bolter battery, Tempest rocket, Twin avenger bolt cannon
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
 * [Missiles] **Hellstrike missile**: +20 pts — *Grants: Armourbane, Limited (1)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Sponsons] **Gravis autocannon battery**: +15 pts — *Grants: Heavy (FP), Breaching (6+)*
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -3258,15 +2449,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Forge Lord** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 8 | 8 | 10 | 2+ | 5+ |
 
-**Base Special Rules:** Battlesmith (2), Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Legiones Thallaxes, Pistol
+**Base Special Rules:** Battlesmith (2), Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Legiones Thallaxes, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Legiones Thallaxes, Machinator array, Power axe, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Legiones Thallaxes, Machinator array, Power axe
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Jump Pack**: +20 pts (max 1) — *Grants: Bulky (2), Deep Strike*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Officer Wargear] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Legion Officer Wargear] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [Legion Officer Wargear] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
@@ -3290,24 +2479,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted power fist**: +25 pts (max 1)
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -3324,16 +2495,10 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have a cyber-familiar selected for it for +10 Points.] **Cyber-familiar**: +10 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its power axe exchanged for] **Thunder hammer**: +5 pts (max 1)
 * [This Model may have its power axe exchanged for] **Forge-crafted thunder hammer**: +15 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3354,7 +2519,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Forge Lord** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | 8 | 8 | 10 | 2+ | 4+ |
 
-**Base Special Rules:** Battlesmith (2), Bulky (2), Doomed Heroics (X), Implacable Advance, Legiones Thallaxes, Slow and Purposeful
+**Base Special Rules:** Battlesmith (2), Bulky (2), Implacable Advance, Legiones Thallaxes, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Legiones Thallaxes, Machinator array
 
@@ -3369,32 +2534,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-plasma**: +10 pts — *Grants: Bolter (Primary), Plasma gun (Secondary), Combi, Limited (1)*
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have a cyber-familiar selected for it for +10 Points.] **Cyber-familiar**: +10 pts (max 1)
@@ -3441,26 +2586,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted Gravis heavy bolter batteries**: 0 pts — *Grants: Gravis heavy bolter battery, Suppressive (2)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted laser destroyers**: 0 pts — *Grants: Laser destroyer, Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3482,15 +2607,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 8 | 7 | 7 | 7 | 3+ | - |
 | **Legionary** | Infantry | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 7 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Heavy (FP), Pistol, Shred (6+), Support Unit (1)
+**Base Special Rules:** Blast (3"), Detonation, Heavy (FP), Pistol, Shred (6+), Support Unit (1)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Heavy bolter, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Heavy bolter, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Forge-crafted heavy flamer**: +10 pts (max 1) — *Grants: Template, Panic (2)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
 * [Legion Equipment] **Nuncio-vox**: +10 pts (max 1)
 * [Legion Heavy Weapons List] **Autocannon**: 0 pts — *Grants: Heavy (FP), Breaching (6+)*
@@ -3512,24 +2635,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sergeant Melee Weapons (no chainsword)] **Forge-crafted thunder hammer**: +25 pts
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Options] **Vexilla**: +10 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
@@ -3548,13 +2653,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Legionary**: +10 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3574,35 +2673,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Herald** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Fear (1), Pistol
+**Base Special Rules:** Blast (3"), Detonation, Fear (1), Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Icon of Allegiance, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Icon of Allegiance, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -3619,12 +2698,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3645,7 +2718,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Herald** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Fear (1), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Fear (1), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Icon of Allegiance
 
@@ -3658,24 +2731,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Thunder hammer**: +10 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -3692,8 +2747,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 
@@ -3715,34 +2768,14 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Herald with Jump Pack** | Infantry (Command, Antigrav) | 12 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Fear (1), Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Fear (1), Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Icon of Allegiance, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Icon of Allegiance, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -3759,15 +2792,9 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its power weapon exchanged for] **Power fist**: +10 pts (max 1)
 * [This Model may have its power weapon exchanged for] **Forge-crafted power fist**: +20 pts
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3874,17 +2901,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Hyperios Missile Tank** | Vehicle | 10 | 4 | 12 | 11 | 10 | 5 | - |  |
 
-**Base Special Rules:** Doomed Heroics (X), Pistol, Rapid Tracking, Skyfire
+**Base Special Rules:** Rapid Tracking, Skyfire
 
-**Default Wargear (Included in Base Cost):** Bolter, Hyperios missile launcher, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolter, Hyperios missile launcher
 
 #### Equipment Options & Paid Upgrades
 * **Dozer blade**: +5 pts (max 1)
 * **Hunter-killer missile**: +5 pts (max 1) — *Grants: Armourbane, Limited (1)*
 * **Searchlight**: +5 pts (max 1)
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pintle Weapons] **Combi-bolter**: +5 pts
 * [Legion Pintle Weapons] **Havoc launcher**: +5 pts — *Grants: Blast (3"), Stun (1)*
 * [Legion Pintle Weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -3894,32 +2919,8 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Pintle #2] **Asphyx bolter**: +3 pts (max 1) — *Grants: Rending (6+)*
 * [Pintle #2] **Combi-bolter**: +5 pts
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -3941,7 +2942,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Indomitus Terminator** | Infantry (Heavy) | 6 | 4 | 4 | 4 | 5 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 | **Indomitus Terminator Sergeant** | Infantry (Sergeant, Heavy) | 6 | 4 | 4 | 4 | 5 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Aberrant, Bulky (2), Clone, Doomed Heroics (X), Implacable Advance, Loot the Dead (X), Vanguard (3)
+**Base Special Rules:** Bulky (2), Implacable Advance, Vanguard (3)
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Power fist
 
@@ -3966,24 +2967,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have its power fist exchanged for one of the following:] **Forge-crafted thunder hammer**: +10 pts
 * [May have its power fist exchanged for one of the following:] **Forge-crafted power fist**: +25 pts
 * [May have its power fist exchanged for one of the following:] **Forge-crafted thunder hammer**: +25 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -4000,8 +2983,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Indomitus Terminator**: +35 pts (max 9)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -4018,7 +2999,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Javelin Speeder** *(Source: Horus Heresy - Liber Astartes 3rd Edition, p. 101)* | Cavalry (Skirmish, Antigrav) | 14 | 4 | 4 | 4 | 6 | 4 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (5") (Frag), Bulky (5), Deep Strike, Doomed Heroics (X), Firing Protocols (3), Heavy (D) (Krak & Flak), Heavy (FP), Heavy RS (Frag), Skyfire (Flak)
+**Base Special Rules:** Blast (5") (Frag), Bulky (5), Deep Strike, Firing Protocols (3), Heavy (D) (Krak & Flak), Heavy (FP), Heavy RS (Frag), Skyfire (Flak)
 
 **Default Wargear (Included in Base Cost):** Cyclone missile launcher, Heavy bolter
 
@@ -4028,32 +3009,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange cyclone missile launcher for:] **Two heavy flamers**: 0 pts — *Grants: Heavy flamer, Template, Panic (1)*
 * [May exchange cyclone missile launcher for:] **Two lascannon**: +5 pts — *Grants: Lascannon, Heavy (D), Armourbane*
 * [May exchange cyclone missile launcher for:] **Two volkite culverin**: +5 pts — *Grants: Volkite culverin, Deflagrate (6), Heavy (FP)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Javelin Speeder**: +75 pts (max 3)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -4070,30 +3031,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Kharybdis Assault Claw** | Vehicle (Flyer, Transport) | 14 | 4 | 12 | 12 | 12 | 8 | 22 | This Model has Access Points on all Facings |
 
-**Base Special Rules:** Doomed Heroics (X), Heavy Drop Transport, Pinning (1)
+**Base Special Rules:** Heavy Drop Transport, Pinning (1)
 
 **Default Wargear (Included in Base Cost):** Kharybdis missile launcher
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4109,7 +3052,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Kratos Assault Tank** | Vehicle (Stable) | 8 | 4 | 14 | 14 | 14 | 10 | - |  |
 
-**Base Special Rules:** Armourbane (AP & Flashburn shells), Blast (5") (HE shells), Breaching (6+), Doomed Heroics (X), Heavy (FP), Ordnance (D), Overload (1) (Flashburn shells), Stun (1) (HE shells)
+**Base Special Rules:** Armourbane (AP & Flashburn shells), Blast (5") (HE shells), Breaching (6+), Heavy (FP), Ordnance (D), Overload (1) (Flashburn shells), Stun (1) (HE shells)
 
 **Default Wargear (Included in Base Cost):** Autocannon, Heavy bolter, Kratos battle cannon
 
@@ -4139,26 +3082,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legiones Decurion] **Decurion Lanius**: +25 pts — *Grants: Brutal Enforcement, Breaching (6+)*
 * [Legiones Decurion] **Decurion Locus**: +30 pts — *Grants: Locus Strike, Augury scanner*
 * [Legiones Decurion] **Decurion Sagittar**: +30 pts — *Grants: Heavy (FP), Breaching (6+), Overload (1), Augury scanner*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Turret] **Volkite cardanelle**: 0 pts — *Grants: Deflagrate (7), Suppressive (1)*
 * [Turret] **Melta blast-gun**: +30 pts — *Grants: Melta (24), Heavy (RS)*
 
@@ -4181,7 +3104,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Land Raider Achilles** | Vehicle (Transport) | 10 | 4 | 14 | 14 | 14 | 10 | 6 | This Model has Access Points on both Side Facings. |
 
-**Base Special Rules:** Armourbane (Shatter), Auto-repair (5+), Barrage (2) (Frag), Blast (5") (Frag), Doomed Heroics (X), Heavy (D) (Shatter), Heavy (FP) (Frag), Heavy (RS), Melta (8)
+**Base Special Rules:** Armourbane (Shatter), Auto-repair (5+), Barrage (2) (Frag), Blast (5") (Frag), Heavy (D) (Shatter), Heavy (FP) (Frag), Heavy (RS), Melta (8)
 
 **Default Wargear (Included in Base Cost):** Quad launcher, Twin multi-melta, Two Sponson Mounted Twin multi-meltas
 
@@ -4196,26 +3119,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its two Sponson Mounted twin multi-meltas exchanged for] **Two Sponson Mounted Twin volkite culverin**: 0 pts — *Grants: Twin volkite culverin, Deflagrate (6), Heavy (FP)*
 * [This Model may have one of each of the following selected for it:] **Hunter-killer missile**: +5 pts (max 1) — *Grants: Armourbane, Limited (1)*
 * [This Model may have one of each of the following selected for it:] **Searchlight**: +5 pts (max 1)
@@ -4239,7 +3142,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Land Raider Carrier** | Vehicle (Transport) | 10 | 4 | 14 | 14 | 14 | 8 | 12 | This Model has Access Points on both Side Facings and the Front Facing. |
 
-**Base Special Rules:** Armourbane, Assault Vehicle, Auto-Repair (5+), Doomed Heroics (X), Heavy (D)
+**Base Special Rules:** Armourbane, Assault Vehicle, Auto-Repair (5+), Heavy (D)
 
 **Default Wargear (Included in Base Cost):** Sponson Mounted Twin Lascannon, Twin heavy bolter, Twin lascannon
 
@@ -4258,26 +3161,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4298,7 +3181,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Land Raider Explorator** | Vehicle (Transport) | 12 | 4 | 14 | 14 | 14 | 8 | 10 | This Model has Access Points on both Side Facings. |
 
-**Base Special Rules:** Armourbane, Auto-Repair (5+), Doomed Heroics (X), Heavy (D), Outflank
+**Base Special Rules:** Armourbane, Auto-Repair (5+), Heavy (D), Outflank
 
 **Default Wargear (Included in Base Cost):** Dozer blade, Twin lascannon, Two Sponson Mounted Twin Lascannon
 
@@ -4318,26 +3201,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4362,7 +3225,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Land Speeder** | Cavalry (Skirmish, Antigrav) | 16 | 4 | 4 | 4 | 5 | 3 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Bulky (4), Deep Strike, Doomed Heroics (X), Firing Protocols (2), Heavy (FP)
+**Base Special Rules:** Bulky (4), Deep Strike, Firing Protocols (2), Heavy (FP)
 
 **Default Wargear (Included in Base Cost):** Augury scanner, Heavy bolter
 
@@ -4382,32 +3245,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange heavy bolter for:] **Graviton gun**: +10 pts — *Grants: Blast (3"), Breaching (6+), Shock (Pinned), Pinning (1)*
 * [May exchange heavy bolter for:] **Plasma cannon**: +10 pts — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [May exchange heavy bolter for:] **Multi-melta**: +20 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Land Speeder**: +50 pts (max 5)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -4428,30 +3271,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Legion Basilisk** | Vehicle | 10 | 4 | 12 | 12 | 10 | 4 | - |  |
 
-**Base Special Rules:** Barrage (2), Blast (5"), Breaching (6+), Doomed Heroics (X), Heavy (FP), Ordnance (RS), Pinning (1)
+**Base Special Rules:** Barrage (2), Blast (5"), Breaching (6+), Heavy (FP), Ordnance (RS), Pinning (1)
 
 **Default Wargear (Included in Base Cost):** Earthshaker cannon, Heavy bolter
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4467,7 +3292,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Legion Champion** | Infantry (Command) | 7 | 6 | 5 | 4 | 4 | 3 | 5 | 5 | 8 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Critical Hit (6+), Deflagrate (5), Detonation, Doomed Heroics (X), Never Back Down, Pistol
+**Base Special Rules:** Blast (3"), Critical Hit (6+), Deflagrate (5), Detonation, Never Back Down, Pistol
 
 **Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Paragon blade, Volkite serpenta
 
@@ -4475,24 +3300,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -4500,8 +3307,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
 * [Ranged weapon] **Combi-melta**: +10 pts — *Grants: Bolter (Primary), Meltagun (Secondary), Melta (6), Combi*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4521,7 +3326,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Legion Champion** | Infantry (Command, Heavy) | 6 | 6 | 5 | 4 | 5 | 4 | 5 | 5 | 8 | 8 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Critical Hit (6+), Doomed Heroics (X), Implacable Advance, Never Back Down, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Critical Hit (6+), Implacable Advance, Never Back Down, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Paragon blade
 
@@ -4536,32 +3341,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-plasma**: +10 pts — *Grants: Bolter (Primary), Plasma gun (Secondary), Combi, Limited (1)*
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Volkite charger**: 0 pts (max 1) — *Grants: Deflagrate (5)*
@@ -4580,39 +3365,19 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Legion Champion with Jump Pack** | Infantry (Command, Antigrav) | 12 | 6 | 5 | 4 | 4 | 3 | 5 | 5 | 8 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Critical Hit (6+), Deep Strike, Detonation, Doomed Heroics (X), Never Back Down
+**Base Special Rules:** Blast (3"), Bulky (2), Critical Hit (6+), Deep Strike, Detonation, Never Back Down
 
 **Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Paragon blade
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its volkite serpenta exchanged for] **Volkite serpenta**: 0 pts (max 1) — *Grants: Deflagrate (5), Pistol*
 * [This Model may have its volkite serpenta exchanged for] **Combi-melta**: +10 pts (max 1) — *Grants: Bolter (Primary), Meltagun (Secondary), Melta (6), Combi*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
@@ -4635,30 +3400,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Legion Medusa** | Vehicle | 10 | 4 | 12 | 12 | 10 | 4 | - |  |
 
-**Base Special Rules:** Barrage (2), Blast (5"), Breaching (5+), Doomed Heroics (X), Heavy (FP), Ordnance (RS), Pinning (2)
+**Base Special Rules:** Barrage (2), Blast (5"), Breaching (5+), Heavy (FP), Ordnance (RS), Pinning (2)
 
 **Default Wargear (Included in Base Cost):** Heavy bolter, Medusa mortar
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4674,7 +3421,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Leviathan Dreadnought** | Walker (Heavy) | 6 | 4 | 4 | 8 | 8 | 7 | 4 | 4 | 12 | 10 | 7 | 5 | 2+ | 5+ |
 
-**Base Special Rules:** Bulky (7), Doomed Heroics (X), Explodes (5+), Implacable Advance, Panic (1), Template
+**Base Special Rules:** Bulky (7), Explodes (5+), Implacable Advance, Panic (1), Template
 
 **Default Wargear (Included in Base Cost):** Heavy flamer, Two Heavy flamers
 
@@ -4682,24 +3429,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Phosphex discharger**: 0 pts (max 1) — *Grants: Blast (3"), Poisoned (3+), Breaching (5+), Panic (3)*
 * [May exchange it's two heavy flamers for:] **Two Twin volkite calivers**: 0 pts — *Grants: Twin volkite caliver, Deflagrate (6), Heavy (FP)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -4733,14 +3462,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Librarian** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 8 | 7 | 9 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Force (D), Pistol
+**Base Special Rules:** Blast (3"), Detonation, Force (D), Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Force sword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Force sword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Force Weapon] **Force axe**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force maul**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force staff**: 0 pts — *Grants: Force (D)*
@@ -4753,24 +3480,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -4783,12 +3492,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Psychic Disciplines] **Telekinesis**: 0 pts (max 1) — *Grants: Force Barrier, Immovable Force, Pinning (2), Force (FP)*
 * [Psychic Disciplines] **Telepathy**: 0 pts (max 1) — *Grants: Mind-Burst, Cursed Whispers, Fear (1), Stun (-)*
 * [Psychic Disciplines] **Thaumaturgy**: 0 pts (max 1) — *Grants: Resurrection, Tranquility, Hatred (Psyker)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4809,7 +3512,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Librarian** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 8 | 7 | 9 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Force (D), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Force (D), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Force sword
 
@@ -4833,32 +3536,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Thunder hammer**: +10 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Combi-bolter**: 0 pts (max 1)
@@ -4885,14 +3568,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Librarian with Jump Pack** | Infantry (Command, Antigrav) | 12 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 8 | 7 | 9 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Force (D), Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Force (D), Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Force sword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Force sword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Force Weapon] **Force axe**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force maul**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force staff**: 0 pts — *Grants: Force (D)*
@@ -4904,32 +3585,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Inferno Pistol**: +10 pts — *Grants: Melta (3), Pistol*
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have up to two of the following Psychic Disciplines selected for it:] **Thaumaturgy**: +10 pts (max 1) — *Grants: Resurrection, Tranquility, Hatred (Psyker)*
 * [This Model may have up to two of the following Psychic Disciplines selected for it:] **Pyromancy**: +15 pts (max 1) — *Grants: Wildfire, Conflagration, Force (S), Panic (1)*
@@ -4937,10 +3598,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have up to two of the following Psychic Disciplines selected for it:] **Divination**: +25 pts (max 1) — *Grants: Every Strike Foreseen, Foresight's Blessing, Duellist's Edge (2)*
 * [This Model may have up to two of the following Psychic Disciplines selected for it:] **Biomancy**: +30 pts (max 1) — *Grants: Biomantic Slam, Biomantic Rage, Force (D), Armourbane*
 * [This Model may have up to two of the following Psychic Disciplines selected for it:] **Telekinesis**: +30 pts (max 1) — *Grants: Force Barrier, Immovable Force, Pinning (2), Force (FP)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -4961,14 +3618,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Master of Signals with Jump Pack** | Infantry (Command, Antigrav) | 12 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 8 | 7 | 7 | 10 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Command vox relay, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Command vox relay, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -4977,37 +3632,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Inferno Pistol**: +10 pts — *Grants: Melta (3), Pistol*
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5028,15 +3659,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Master of Descent** | Infantry (Command, Antigrav) | 12 | 5 | 5 | 4 | 4 | 3 | 5 | 3 | 9 | 8 | 8 | 9 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Master of Descent, Pistol, Tip of the Spear
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Master of Descent, Tip of the Spear
 
-**Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Reclaimed autogun, Strato-vox
+**Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Strato-vox
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Officer Wargear] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Legion Officer Wargear] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [Legion Officer Wargear] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
@@ -5060,24 +3689,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted power fist**: +25 pts (max 1)
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -5094,12 +3705,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5120,14 +3725,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Master of Signals** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 8 | 7 | 7 | 10 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Detonation, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Command vox relay, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Command vox relay, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -5137,36 +3740,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5199,26 +3778,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sponson Weapons] **Heavy Flamers**: 0 pts — *Grants: Heavy flamer, Template, Panic (1)*
 * [Legion Sponson Weapons] **Volkite Culverin**: +10 pts — *Grants: Deflagrate (6), Heavy (FP)*
 * [Legion Sponson Weapons] **Lascannon**: +20 pts — *Grants: Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5239,7 +3798,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Moritat** | Infantry (Specialist, Antigrav) | 12 | 4 | 6 | 4 | 4 | 3 | 5 | 3 | 8 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Bitter Duty, Blast (3"), Bulky (2), Deep Strike, Deflagrate (5), Detonation, Doomed Heroics (X), Firestorm, Overload (1), Phage (T), Pistol, Poisoned (2+)
+**Base Special Rules:** Bitter Duty, Blast (3"), Bulky (2), Deep Strike, Deflagrate (5), Detonation, Firestorm, Overload (1), Phage (T), Pistol, Poisoned (2+)
 
 **Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Overcharged volkite serpenta, Rad grenades, Two overcharged volkite serpenta
 
@@ -5248,24 +3807,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * **Corvid Pattern Jump Pack**: +10 pts (max 1) — *Grants: Bulky (3)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -5273,8 +3814,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
 * [Ranged weapons] **Two overcharged plasma pistols**: +10 pts — *Grants: Overcharged plasma pistol, Breaching (4+), Overload (1), Pistol*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5294,7 +3833,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Moritat Mortalis** | Infantry (Specialist) | 7 | 4 | 6 | 4 | 4 | 3 | 5 | 3 | 8 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Bitter Duty, Blast (3"), Deflagrate (5), Detonation, Doomed Heroics (X), Firestorm, Overload (1), Phage (T), Pistol, Poisoned (2+)
+**Base Special Rules:** Bitter Duty, Blast (3"), Deflagrate (5), Detonation, Firestorm, Overload (1), Phage (T), Pistol, Poisoned (2+)
 
 **Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Overcharged volkite serpenta, Rad grenades, Two overcharged volkite serpenta
 
@@ -5302,24 +3841,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -5327,8 +3848,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
 * [Ranged weapons] **Two overcharged plasma pistols**: +10 pts — *Grants: Overcharged plasma pistol, Breaching (4+), Overload (1), Pistol*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5349,14 +3868,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Mortalis Destroyer** | Infantry | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 7 | 8 | 7 | 7 | 3+ | - |
 | **Mortalis Destroyer Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Bitter Duty, Blast (3"), Clone, Detonation, Doomed Heroics (X), Firestorm, Loot the Dead (X), Phage (T), Pistol, Poisoned (2+), Shred (6+), Vanguard (2)
+**Base Special Rules:** Bitter Duty, Blast (3"), Detonation, Firestorm, Phage (T), Pistol, Poisoned (2+), Shred (6+), Vanguard (2)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Rad grenades, Reclaimed autogun, Two Bolt Pistols
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Rad grenades, Two Bolt Pistols
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [For every five Models in this Unit, one Mortalis Destroyer in this Unit may have] **One bolt pistol and one Plasma pistol**: +5 pts — *Grants: Plasma pistol, Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained)*
 * [For every five Models in this Unit, one Mortalis Destroyer in this Unit may have] **One bolt pistol and one Disintegrator rifle**: +10 pts — *Grants: Disintegrator rifle, Overload (1), Bolt pistol, Pistol*
 * [For every five Models in this Unit, one Mortalis Destroyer in this Unit may have] **One bolt pistol and one Graviton gun**: +10 pts — *Grants: Graviton gun, Blast (3"), Breaching (6+), Shock (Pinned)*
@@ -5380,24 +3897,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have melta bombs for +10 Points.] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [May have phosphex bombs for +10 Points.] **Phosphex bombs**: +10 pts (max 1) — *Grants: Blast (3"), Poisoned (3+), Breaching (5+), Panic (3)*
 * [Melee] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One Mortalis Destroyer in this Unit may have one vexilla selected for it for +10 Points.] **Vexilla**: +10 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -5415,13 +3914,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Mortalis Destroyer**: +15 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5441,14 +3934,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Mortificator** | Infantry (Specialist) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 3 | 8 | 8 | 7 | 9 | 2+ | 5+ |
 
-**Base Special Rules:** Battlesmith (2), Blast (3"), Detonation, Doomed Heroics (X), Pistol, Shock (Pinning, Stunned, Suppressed)
+**Base Special Rules:** Battlesmith (2), Blast (3"), Detonation, Pistol, Shock (Pinning, Stunned, Suppressed)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Corposant stave, Frag grenades, Krak grenades, Reclaimed autogun, Servo-arm
+**Default Wargear (Included in Base Cost):** Bolt pistol, Corposant stave, Frag grenades, Krak grenades, Servo-arm
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -5457,37 +3948,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Inferno Pistol**: +10 pts — *Grants: Melta (3), Pistol*
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5508,7 +3975,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Mortificator** | Infantry (Specialist, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 3 | 8 | 8 | 7 | 9 | 2+ | 4+ |
 
-**Base Special Rules:** Battlesmith (2), Bulky (2), Doomed Heroics (X), Implacable Advance, Shock (Pinning, Stunned, Suppressed), Slow and Purposeful
+**Base Special Rules:** Battlesmith (2), Bulky (2), Implacable Advance, Shock (Pinning, Stunned, Suppressed), Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Corposant stave, Servo-arm
 
@@ -5523,32 +3990,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-plasma**: +10 pts — *Grants: Bolter (Primary), Plasma gun (Secondary), Combi, Limited (1)*
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Volkite charger**: 0 pts (max 1) — *Grants: Deflagrate (5)*
@@ -5571,14 +4018,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Centurion** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 9 | 8 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Officer of the Line (2), Outflank, Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Firestorm, Implacable Advance, Officer of the Line (2), Outflank
 
-**Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Outrider, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Outrider
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Officer Wargear] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Legion Officer Wargear] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [Legion Officer Wargear] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
@@ -5603,24 +4048,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -5637,8 +4064,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Centurion on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Centurion on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Centurion on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -5649,10 +4074,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Outrider Centurion may have its twin bolter exchanged for] **Twin bolter**: 0 pts (max 1)
 * [This Outrider Centurion may have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5672,14 +4093,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Chaplain** | Cavalry (Command) | 14 | 5 | 4 | 4 | 4 | 4 | 5 | 4 | 9 | 10 | 8 | 6 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (6+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Outflank, Pistol
+**Base Special Rules:** Blast (3"), Breaching (6+), Bulky (2), Deep Strike, Detonation, Firestorm, Implacable Advance, Outflank
 
-**Default Wargear (Included in Base Cost):** Crozius arcanum, Frag grenades, Krak grenades, Outrider, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Crozius arcanum, Frag grenades, Krak grenades, Outrider
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -5689,32 +4108,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Chaplain on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Chaplain on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Chaplain on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -5724,10 +4123,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Outrider Chaplain may have its twin bolter exchanged for] **Twin bolter**: 0 pts (max 1)
 * [This Outrider Chaplain may have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5747,14 +4142,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Delegatus** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 9 | 8 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Consul-Delegatus, Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Heavy (FP), Implacable Advance, Outflank, Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Consul-Delegatus, Deep Strike, Detonation, Firestorm, Heavy (FP), Implacable Advance, Outflank, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Heavy bolter, Krak grenades, One Apex Detachment, Outrider, Reclaimed autogun, Twin bolter
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Heavy bolter, Krak grenades, One Apex Detachment, Outrider, Twin bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [High Command Detachment Choice] **One Auxiliary Detachment**: 0 pts (max 1)
 * [High Command Detachment Choice] **Two Tank Detachments**: 0 pts (max 1)
 * [Legion Officer Wargear] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
@@ -5781,24 +4174,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -5815,18 +4190,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Delegatus on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Delegatus on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [This Delegatus on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Multi-melta**: +20 pts (max 1) — *Grants: Melta (8), Heavy (RS)*
 * [This Model may have its chainsword and/or bolt pistol exchanged for] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Outrider Delegatus may have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -5846,7 +4215,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Esoterist** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 7 | 8 | 10 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (3+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Fear (1), Firestorm, Force (D), Implacable Advance, Outflank, Pistol, Shred (5+)
+**Base Special Rules:** Blast (3"), Breaching (3+), Bulky (2), Deep Strike, Detonation, Fear (1), Firestorm, Force (D), Implacable Advance, Outflank, Pistol, Shred (5+)
 
 **Default Wargear (Included in Base Cost):** Anathemata, Archeotech pistol, Force sword, Frag grenades, Krak grenades, Outrider
 
@@ -5857,32 +4226,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Force Weapon] **Force staff**: 0 pts — *Grants: Force (D)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Esoterist on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Esoterist on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Esoterist on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -5918,7 +4267,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Forge Lord** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 9 | 8 | 8 | 9 | 2+ | 5+ |
 
-**Base Special Rules:** Battlesmith (2), Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Heavy (FP), Implacable Advance, Legiones Thallaxes, Outflank
+**Base Special Rules:** Battlesmith (2), Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Firestorm, Heavy (FP), Implacable Advance, Legiones Thallaxes, Outflank
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Frag grenades, Heavy bolter, Krak grenades, Legiones Thallaxes, Machinator array, Outrider, Power axe, Twin bolter
 
@@ -5934,32 +4283,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Forge Lord on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Forge Lord on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [This Forge Lord on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Multi-melta**: +20 pts (max 1) — *Grants: Melta (8), Heavy (RS)*
@@ -5988,35 +4317,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Herald** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 9 | 9 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Fear (1), Firestorm, Implacable Advance, Outflank, Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Fear (1), Firestorm, Implacable Advance, Outflank, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Icon of Allegiance, Krak grenades, Outrider, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Icon of Allegiance, Krak grenades, Outrider
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -6033,8 +4342,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Herald on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Herald on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Herald on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -6044,10 +4351,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Outrider Herald may have its twin bolter exchanged for] **Twin bolter**: 0 pts (max 1)
 * [This Outrider Herald may have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6068,7 +4371,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Legion Champion** | Cavalry (Command) | 14 | 6 | 5 | 4 | 4 | 4 | 5 | 5 | 8 | 8 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Critical Hit (6+), Deep Strike, Deflagrate (5), Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Never Back Down, Outflank, Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Critical Hit (6+), Deep Strike, Deflagrate (5), Detonation, Firestorm, Implacable Advance, Never Back Down, Outflank, Pistol
 
 **Default Wargear (Included in Base Cost):** Frag grenades, Krak grenades, Outrider, Paragon blade, Volkite serpenta
 
@@ -6076,32 +4379,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Legion Champion on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Legion Champion on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Legion Champion on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -6128,14 +4411,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Librarian** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 8 | 7 | 9 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Force (D), Implacable Advance, Outflank, Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Firestorm, Force (D), Implacable Advance, Outflank, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Force sword, Frag grenades, Krak grenades, Outrider, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Force sword, Frag grenades, Krak grenades, Outrider
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Force Weapon] **Force axe**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force maul**: 0 pts — *Grants: Force (D)*
 * [Force Weapon] **Force staff**: 0 pts — *Grants: Force (D)*
@@ -6148,32 +4429,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Librarian on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Librarian on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Librarian on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -6187,10 +4448,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have up to two of the following Psychic Disciplines selected for it:] **Telekinesis**: +30 pts (max 1) — *Grants: Force Barrier, Immovable Force, Pinning (2), Force (FP)*
 * [This Outrider Librarian may have its twin bolter exchanged for] **Twin bolter**: 0 pts (max 1)
 * [This Outrider Librarian may have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6211,14 +4468,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Master of Signals** | Cavalry (Command) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 8 | 7 | 7 | 9 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Outflank, Pistol
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Firestorm, Implacable Advance, Outflank
 
-**Default Wargear (Included in Base Cost):** Command vox relay, Frag grenades, Krak grenades, Outrider, Reclaimed autogun, Twin bolter
+**Default Wargear (Included in Base Cost):** Command vox relay, Frag grenades, Krak grenades, Outrider, Twin bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -6228,32 +4483,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Master of Signals on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Heavy bolter**: 0 pts (max 1) — *Grants: Heavy (FP)*
 * [This Master of Signals on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Master of Signals on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -6261,10 +4496,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have its bolt pistol exchanged for] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Outrider Master of Signals may have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6285,14 +4516,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Praetor** | Cavalry (Command) | 14 | 6 | 5 | 4 | 4 | 5 | 5 | 5 | 10 | 9 | 9 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Doomed Heroics (X), Pistol, Shred (6+)
+**Base Special Rules:** Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, One Apex Detachment, Outrider, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, One Apex Detachment, Outrider
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [High Command Detachment Choice] **One Auxiliary Detachment**: 0 pts (max 1)
 * [High Command Detachment Choice] **Two Tank Detachments**: 0 pts (max 1)
 * [Legion Officer Wargear] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
@@ -6319,24 +4548,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Outrider Praetor] **Frag grenades**: 0 pts (max 1) — *Grants: Blast (3")*
 * [Outrider Praetor] **Krak grenades**: 0 pts (max 1) — *Grants: Detonation*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
@@ -6355,8 +4566,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its bolt pistol exchanged for] **Archeotech pistol**: +15 pts (max 1) — *Grants: Breaching (3+), Pistol*
 * [This Model may have its bolt pistol exchanged for] **Paragon blade**: +15 pts (max 1) — *Grants: Critical Hit (6+)*
@@ -6369,10 +4578,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Praetor on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Praetor on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [This Praetor on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Multi-melta**: +20 pts (max 1) — *Grants: Melta (8), Heavy (RS)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6389,14 +4594,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Primus Medicae** | Cavalry (Specialist) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 3 | 8 | 8 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Bulky (2), Deep Strike, Doomed Heroics (X), Firestorm, Heavy (FP), Implacable Advance, Medic (4+), Outflank, Pistol
+**Base Special Rules:** Bulky (2), Deep Strike, Firestorm, Heavy (FP), Implacable Advance, Medic (4+), Outflank
 
-**Default Wargear (Included in Base Cost):** Heavy bolter, Outrider, Reclaimed autogun, Twin bolter
+**Default Wargear (Included in Base Cost):** Heavy bolter, Outrider, Twin bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Officer Wargear] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Legion Officer Wargear] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [Legion Officer Wargear] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
@@ -6421,24 +4624,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -6455,8 +4640,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol and/or chainsword exchanged for] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [This Model may have its bolt pistol and/or chainsword exchanged for] **Chainsword**: 0 pts (max 1) — *Grants: Shred (6+)*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
@@ -6464,10 +4647,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Primus Medicae on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Primus Medicae on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [This Primus Medicae on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Multi-melta**: +20 pts (max 1) — *Grants: Melta (8), Heavy (RS)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6487,14 +4666,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Outrider Siege Breaker** | Cavalry (Command, Heavy) | 14 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 9 | 9 | 8 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Outflank, Panic (3), Pistol, Poisoned (3+)
+**Base Special Rules:** Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Firestorm, Implacable Advance, Outflank, Panic (3), Poisoned (3+)
 
-**Default Wargear (Included in Base Cost):** Augury scanner, Cognis-signum, Frag grenades, Krak grenades, Outrider, Phosphex bombs, Reclaimed autogun, Thunder hammer, Twin bolter
+**Default Wargear (Included in Base Cost):** Augury scanner, Cognis-signum, Frag grenades, Krak grenades, Outrider, Phosphex bombs, Thunder hammer, Twin bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -6504,24 +4681,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Mount] **Scimitar Jetbike**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Forge-crafted thunder hammer**: +10 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
@@ -6529,8 +4688,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
@@ -6539,10 +4696,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Siege Breaker on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +10 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [This Siege Breaker on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +15 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [This Siege Breaker on Scimitar Jetbike may have its heavy bolter exchanged for one of the following:] **Multi-melta**: +20 pts (max 1) — *Grants: Melta (8), Heavy (RS)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6564,15 +4717,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Optae** | Infantry (Command) | 7 | 5 | 4 | 4 | 4 | 2 | 5 | 3 | 9 | 8 | 8 | 8 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Jump Pack] **Jump Pack**: +20 pts (max 1) — *Grants: Bulky (2), Deep Strike*
 * [Jump Pack] **Corvid Pattern Jump Pack**: +30 pts (max 1) — *Grants: Bulky (3)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
@@ -6606,24 +4757,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Asphyx bolter**: +3 pts — *Grants: Rending (6+)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +20 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -6641,12 +4774,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6667,14 +4794,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Outrider Chosen** | Cavalry | 14 | 5 | 4 | 4 | 4 | 3 | 4 | 3 | 8 | 8 | 7 | 6 | 2+ | - |
 | **Outrider Chosen Champion** | Cavalry (Champion) | 14 | 5 | 4 | 4 | 4 | 3 | 4 | 4 | 8 | 8 | 7 | 6 | 2+ | - |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Outflank, Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Bulky (2), Detonation, Firestorm, Implacable Advance, Outflank, Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun, Twin bolter
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Twin bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -6695,24 +4820,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have its bolt pistol exchanged for] **Combat shield**: +4 pts (max 1)
 * [May have its bolt pistol exchanged for] **Disintegrator pistol**: +5 pts (max 1) — *Grants: Pistol, Overload (1)*
 * [May have its twin bolter exchanged for] **Twin plasma gun**: +15 pts (max 1) — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One Outrider Chosen in this Unit may have one Legion standard selected for it for +20 Points.] **Legion standard**: +20 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -6730,13 +4837,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Outrider Chosen**: +40 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6757,14 +4858,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Outrider Sergeant** | Cavalry (Sergeant) | 14 | 4 | 4 | 4 | 4 | 2 | 4 | 1 | 8 | 8 | 7 | 6 | 3+ | - |
 | **Outrider** | Cavalry | 14 | 4 | 4 | 4 | 4 | 2 | 4 | 1 | 7 | 8 | 7 | 6 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Bulky (2), Clone, Detonation, Doomed Heroics (X), Firestorm, Implacable Advance, Loot the Dead (X), Outflank, Pistol, Shred (6+), Vanguard (1)
+**Base Special Rules:** Blast (3"), Bulky (2), Detonation, Firestorm, Implacable Advance, Outflank, Pistol, Shred (6+), Vanguard (1)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun, Twin bolter
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Twin bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [All may exchange twin bolter for:] **Twin plasma gun**: 0 pts — *Grants: Twin plasma gun (Maximal), Twin plasma gun (Sustained), Breaching (5+) (Sustained), Breaching (4+) (Maximal)*
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
 * [Legion Equipment] **Nuncio-vox**: +10 pts (max 1)
@@ -6787,24 +4886,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [May exchange chainsword for:] **Astartes shotgun**: 0 pts — *Grants: Stun (0)*
 * [May exchange chainsword for:] **Chainaxe**: 0 pts — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -6821,13 +4902,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Outrider**: +20 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6847,16 +4922,14 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Overseer** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (6+), Detonation, Doomed Heroics (X), Fear (1), Master of Auxilia, Pistol
+**Base Special Rules:** Blast (3"), Breaching (6+), Detonation, Fear (1), Master of Auxilia, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Power lash, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Power lash
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * **Vexilla**: +10 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -6867,36 +4940,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [May exchange power lash for:] **Power maul**: 0 pts — *Grants: Breaching (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -6916,14 +4965,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Pathfinder** | Infantry (Command, Light, Skirmish) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 8 | 8 | 8 | 4+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Infiltrate (9), Move Through Cover, Pistol
+**Base Special Rules:** Blast (3"), Detonation, Infiltrate (9), Move Through Cover, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
 * [Legion Combi-weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -6955,24 +5002,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted power fist**: +25 pts (max 1)
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -6989,8 +5018,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its bolter and bolt pistol exchanged for] **Pair of lightning claws**: +20 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [This Model may have its bolter exchanged for] **Astartes shotgun**: +2 pts (max 1) — *Grants: Stun (0)*
@@ -6999,10 +5026,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Model with a bolter may have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [This Model with a bolter may have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7027,17 +5050,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Praetor** | Infantry (Command) | 7 | 6 | 5 | 4 | 4 | 4 | 5 | 5 | 10 | 9 | 9 | 9 | 2+ | 4+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Detonation, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades, One Apex Detachment, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades, One Apex Detachment
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * **Cyber-familiar**: +10 pts (max 1)
 * **Insidious Corruption**: +20 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [High Command Detachment Choice] **One Auxiliary Detachment**: 0 pts (max 1)
 * [High Command Detachment Choice] **Two Tank Detachments**: 0 pts (max 1)
 * [Jump Pack] **Jump Pack**: +20 pts (max 1) — *Grants: Bulky (2), Deep Strike*
@@ -7083,24 +5104,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Paragon blade**: +15 pts — *Grants: Critical Hit (6+)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +20 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -7118,12 +5121,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7144,7 +5141,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Saturnine Praetor** | Infantry (Command, Heavy) | 5 | 6 | 5 | 4 | 6 | 6 | 4 | 4 | 10 | 9 | 9 | 9 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (4), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (4), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** One Apex Detachment, Thermal Diffraction Field
 
@@ -7159,32 +5156,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Melee Weapons:] **Saturnine disruption fist**: 0 pts (max 1)
 * [Melee Weapons:] **Saturnine war axe**: 0 pts (max 1) — *Grants: Reaping Blow (2)*
 * [Melee Weapons:] **Saturnine concussion hammer**: +10 pts (max 1) — *Grants: Critical Hit (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7205,7 +5182,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Praetor** | Infantry (Command, Heavy) | 6 | 6 | 5 | 4 | 5 | 5 | 5 | 5 | 10 | 9 | 9 | 9 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, One Apex Detachment
 
@@ -7231,24 +5208,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
 * [May exchange combi-bolter for:] **Volkite charger**: 0 pts — *Grants: Deflagrate (5)*
 * [May exchange power weapon for:] **Paragon blade**: +15 pts — *Grants: Critical Hit (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +5 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -7266,8 +5225,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 
@@ -7287,15 +5244,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Chosen Champion** | Infantry (Champion, Sergeant) | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 4 | 8 | 8 | 7 | 7 | 2+ | - |
 | **Chosen** | Infantry | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Legion standard**: +20 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Any model in this Unit may have their bolter and bolt pistol exchanged for one pair of lightning claws:] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
@@ -7330,24 +5285,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Disintegrator rifle**: +5 pts — *Grants: Overload (1)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -7364,13 +5301,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Chosen**: +20 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7391,14 +5322,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Scimitar Chosen** | Cavalry (Antigrav) | 16 | 5 | 4 | 4 | 4 | 3 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | - |
 | **Scimitar Chosen Champion** | Cavalry (Champion, Antigrav) | 16 | 5 | 4 | 4 | 4 | 3 | 4 | 4 | 8 | 8 | 7 | 7 | 2+ | - |
 
-**Base Special Rules:** Blast (3"), Bulky (3), Deep Strike, Detonation, Doomed Heroics (X), Heavy (FP), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Bulky (3), Deep Strike, Detonation, Heavy (FP), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Heavy bolter, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Heavy bolter, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -7420,24 +5349,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have its heavy bolter exchanged for one of the following:] **Volkite culverin**: +5 pts (max 1) — *Grants: Deflagrate (6), Heavy (FP)*
 * [May have its heavy bolter exchanged for one of the following:] **Plasma cannon**: +10 pts (max 1) — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [May have its heavy bolter exchanged for one of the following:] **Multi-melta**: +15 pts (max 1) — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One Scimitar Chosen in this Unit may have one Legion standard selected for it for +20 Points.] **Legion standard**: +20 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -7455,13 +5366,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Scimitar Chosen**: +45 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7482,15 +5387,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Chosen Champion w/Jump Pack** | Infantry (Champion, Antigrav, Sergeant) | 12 | 5 | 4 | 4 | 4 | 2 | 4 | 4 | 8 | 8 | 7 | 7 | 2+ | - |
 | **Chosen w/Jump Pack** | Infantry (Antigrav) | 12 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | - |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Legion standard**: +20 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Any model in this Unit may have their bolter and bolt pistol exchanged for one pair of lightning claws:] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
@@ -7525,24 +5428,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Disintegrator rifle**: +5 pts — *Grants: Overload (1)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -7559,13 +5444,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Chosen w/Jump Pack**: +25 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7585,15 +5464,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Praevian** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 8 | 8 | 9 | 2+ | 5+ |
 
-**Base Special Rules:** Battlesmith (1), Blast (3"), Detonation, Doomed Heroics (X), Feel No Pain (5+), Master of Automata, Pistol
+**Base Special Rules:** Battlesmith (1), Blast (3"), Detonation, Feel No Pain (5+), Master of Automata, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Cortex controller, Cyber-familiar, Frag grenades, Krak grenades, Master of Automata, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Cortex controller, Cyber-familiar, Frag grenades, Krak grenades, Master of Automata
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -7603,36 +5480,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7654,7 +5507,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Predator** | Vehicle | 12 | 4 | 13 | 12 | 10 | 5 | - |  |
 
-**Base Special Rules:** Breaching (6+), Doomed Heroics (X), Heavy (FP)
+**Base Special Rules:** Breaching (6+), Heavy (FP)
 
 **Default Wargear (Included in Base Cost):** Predator cannon
 
@@ -7680,26 +5533,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legiones Decurion] **Decurion Lanius**: +25 pts — *Grants: Brutal Enforcement, Breaching (6+)*
 * [Legiones Decurion] **Decurion Locus**: +30 pts — *Grants: Locus Strike, Augury scanner*
 * [Legiones Decurion] **Decurion Sagittar**: +30 pts — *Grants: Heavy (FP), Breaching (6+), Overload (1), Augury scanner*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Turret] **Flamestorm cannon**: 0 pts — *Grants: Template, Panic (2)*
 * [Turret] **Volkite macro saker**: +5 pts — *Grants: Deflagrate (6)*
 * [Turret] **Twin lascannon**: +10 pts — *Grants: Heavy (D), Armourbane*
@@ -7728,15 +5561,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Primus Medicae** | Infantry (Specialist) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 3 | 8 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Medic (4+), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Medic (4+), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Narthecium, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Narthecium
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Jump Pack**: +20 pts (max 1) — *Grants: Bulky (2), Deep Strike*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
 * [Legion Combi-weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -7768,24 +5599,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted power fist**: +25 pts (max 1)
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -7802,16 +5615,10 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its bolt pistol exchanged for] **Astartes shotgun**: +2 pts (max 1) — *Grants: Stun (0)*
 * [This Model may have its bolt pistol exchanged for] **Volkite charger**: +2 pts (max 1) — *Grants: Deflagrate (5)*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -7836,7 +5643,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Primus Medicae** | Infantry (Specialist, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 3 | 8 | 8 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Implacable Advance, Medic (4+), Slow and Purposeful
+**Base Special Rules:** Bulky (2), Implacable Advance, Medic (4+), Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Narthecium
 
@@ -7857,24 +5664,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Thunder hammer**: +10 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -7891,8 +5680,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Combi-bolter**: 0 pts (max 1)
@@ -7917,30 +5704,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 ### Rapier Battery
 * **Battlefield Role:** Support
 
-**Base Special Rules:** Doomed Heroics (X), Rapier Crew, Slow and Purposeful, Support Unit (1)
+**Base Special Rules:** Rapier Crew, Slow and Purposeful, Support Unit (1)
 
 #### Equipment Options & Paid Upgrades
 * **Rapier Crew**: +40 pts (max 4) — *Grants: Legionary, Rapier Carrier*
 * **Rapier Crew (Master Sergeant)**: +40 pts (max 0) — *Grants: Legionary, Rapier Carrier, Legionary (Master Sergeant)*
 * **Rapier Crew (Petty Warlord)**: +40 pts (max 0) — *Grants: Legionary, Rapier Carrier, Legionary (Petty Warlord)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -7962,14 +5731,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Recon Sergeant** | Infantry (Sergeant, Skirmish) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 8 | 7 | 7 | 7 | 3+ | - |
 | **Recon Legionary** | Infantry (Skirmish) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 7 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Infiltrate (9), Move Through Cover, Pistol, Shred (6+), Stun (0), Support Unit (2)
+**Base Special Rules:** Blast (3"), Detonation, Infiltrate (9), Move Through Cover, Pistol, Shred (6+), Stun (0), Support Unit (2)
 
-**Default Wargear (Included in Base Cost):** Astartes shotgun, Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Astartes shotgun, Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
 * [Legion Equipment] **Nuncio-vox**: +10 pts (max 1)
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
@@ -7991,24 +5758,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange Astartes shotgun for:] **Nemesis bolter**: +5 pts — *Grants: Precision (4+), Pinning (1), Breaching (5+), Heavy (RS)*
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -8026,13 +5775,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Recon Legionary**: +17 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8057,17 +5800,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Rhino** | Vehicle (Transport) | 12 | 4 | 12 | 11 | 10 | 5 | 12 | This Model has Access Points on both Side Facings and the Rear Facing. |
 
-**Base Special Rules:** Auto-Repair (4+), Doomed Heroics (X), Light Transport, Pistol
+**Base Special Rules:** Auto-Repair (4+), Light Transport
 
-**Default Wargear (Included in Base Cost):** Bolter, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolter
 
 #### Equipment Options & Paid Upgrades
 * **Dozer blade**: +5 pts (max 1)
 * **Searchlight**: +5 pts (max 1)
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
 * **Hunter-killer missile**: +10 pts (max 1) — *Grants: Armourbane, Limited (1)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pintle Weapons] **Combi-bolter**: +5 pts
 * [Legion Pintle Weapons] **Havoc launcher**: +5 pts — *Grants: Blast (3"), Stun (1)*
 * [Legion Pintle Weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -8077,32 +5818,8 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Pintle #2] **Asphyx bolter**: +3 pts (max 1) — *Grants: Rending (6+)*
 * [Pintle #2] **Combi-bolter**: +5 pts
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8152,7 +5869,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Sabre** | Vehicle (Rapid) | 16 | 4 | 12 | 11 | 10 | 4 | - |  |
 
-**Base Special Rules:** Breaching (5+), Doomed Heroics (X), Heavy (FP), Outflank
+**Base Special Rules:** Breaching (5+), Heavy (FP), Outflank
 
 **Default Wargear (Included in Base Cost):** Anvillus snub autocannon, Heavy bolter
 
@@ -8174,26 +5891,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8214,7 +5911,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Saturnine Dreadnought** | Walker (Heavy) | 6 | 4 | 4 | 8 | 8 | 8 | 3 | 2 | 12 | 10 | 7 | 5 | 2+ | 4+ |
 
-**Base Special Rules:** (Barrage (1), Blast (5"), Breaching (5+) (Maximal), Breaching (6+) (Sustained), Bulky (8), Doomed Heroics (X), Explodes (4+), Overload (2), Panic (2), Template
+**Base Special Rules:** (Barrage (1), Blast (5"), Breaching (5+) (Maximal), Breaching (6+) (Sustained), Bulky (8), Explodes (4+), Overload (2), Panic (2), Template
 
 **Default Wargear (Included in Base Cost):** Disintegrator cannon, Heavy plasma bombard, Photonic incinerator, Thermal Diffraction Field, Two Photonic incinerators
 
@@ -8222,24 +5919,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * [Both of this Model's photonic incinerators may be exchanged for one of the following:] **Two Concussive resonators**: +10 pts — *Grants: Concussive resonator, Overload (1), Template, Stun (2)*
 * [Both of this Model's photonic incinerators may be exchanged for one of the following:] **Two Heavy particle shredders**: +10 pts — *Grants: Heavy particle shredder, Overload (1), Template, Breaching (6+) (Sustained)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -8273,7 +5952,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Saturnine Chosen** | Infantry (Heavy) | 5 | 5 | 4 | 4 | 6 | 3 | 3 | 3 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 | **Saturnine Chosen Champion** | Infantry (Champion, Sergeant, Heavy) | 5 | 5 | 4 | 4 | 6 | 3 | 3 | 3 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (4), Doomed Heroics (X), Explodes (6+), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (4), Explodes (6+), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Paired Saturnine Disruption Fists, Saturnine Teleport Synchroniser, Thermal Diffraction Field
 
@@ -8286,24 +5965,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange Paired Saturnine Disruption Fists for:] **Saturnine war axe and one Saturnine disruption fist**: +10 pts — *Grants: Saturnine disruption fist, Saturnine war axe, Reaping Blow (2)*
 * [May exchange Paired Saturnine Disruption Fists for:] **Saturnine concussion hammer and one Saturnine disruption fist**: +20 pts — *Grants: Saturnine disruption fist, Saturnine concussion hammer, Critical Hit (6+)*
 * [May exchange Paired Saturnine Disruption Fists for:] **Twin heavy disintegrator and one Saturnine disruption fist**: +20 pts (max 1) — *Grants: Saturnine disruption fist, Twin heavy disintegrator, Overload (2) (Maximal)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One may take] **Legion standard**: +20 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
@@ -8311,8 +5972,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Saturnine Chosen**: +60 pts (max 5)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -8335,7 +5994,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Saturnine Terminator** | Infantry (Heavy) | 5 | 4 | 4 | 4 | 6 | 3 | 3 | 2 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 | **Saturnine Terminator Sergeant** | Infantry (Sergeant, Heavy) | 5 | 4 | 4 | 4 | 6 | 3 | 3 | 2 | 8 | 8 | 7 | 7 | 2+ | 4+ |
 
-**Base Special Rules:** Barrage (1), Blast (3"), Breaching (5+) (Maximal), Breaching (6+) (Sustained), Bulky (4), Doomed Heroics (X), Explodes (6+), Implacable Advance, Overload (2) (Maximal), Slow and Purposeful
+**Base Special Rules:** Barrage (1), Blast (3"), Breaching (5+) (Maximal), Breaching (6+) (Sustained), Bulky (4), Explodes (6+), Implacable Advance, Overload (2) (Maximal), Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Occulix targeting auspex, Plasma bombard, Saturnine disruption fist, Thermal Diffraction Field
 
@@ -8346,24 +6005,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Any model in this Unit may have its Saturnine disruption fist exchanged for one of the following:] **Twin heavy disintegrator**: +10 pts — *Grants: Overload (2) (Maximal)*
 * [Any model in this Unit may have its plasma bombard exchanged for one of the following:] **Twin heavy disintegrator**: +10 pts — *Grants: Overload (2) (Maximal)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
@@ -8392,15 +6033,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Scimitar Sergeant** | Cavalry (Sergeant, Antigrav) | 16 | 4 | 4 | 4 | 4 | 2 | 4 | 1 | 8 | 8 | 7 | 7 | 3+ | - |
 | **Scimitar Hunter** *(Source: Horus Heresy - Liber Astartes 3rd Edition, p. 100)* | Cavalry (Antigrav) | 16 | 4 | 4 | 4 | 4 | 2 | 4 | 1 | 7 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Bulky (3), Deep Strike, Detonation, Doomed Heroics (X), Heavy (FP), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Bulky (3), Deep Strike, Detonation, Heavy (FP), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Heavy bolter, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Heavy bolter, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Augury scanner**: +10 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [Exchange heavy bolter for:] **Multi-melta**: 0 pts — *Grants: Melta (8), Heavy (RS)*
 * [Exchange heavy bolter for:] **Plasma cannon**: 0 pts — *Grants: Plasma cannon (Maximal), Plasma cannon (Sustained), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
@@ -8422,24 +6061,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sergeant Melee Weapons (no chainsword)] **Forge-crafted thunder hammer**: +25 pts
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [Melee Weapon] **Chainaxe**: 0 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -8456,13 +6077,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Scimitar Hunter**: +30 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8482,17 +6097,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Scorpius Missile Tank** | Vehicle | 12 | 4 | 12 | 11 | 10 | 5 | - |  |
 
-**Base Special Rules:** Barrage (2), Blast (3"), Breaching (5+), Doomed Heroics (X), Heavy (FP), Pistol
+**Base Special Rules:** Barrage (2), Blast (3"), Breaching (5+), Heavy (FP)
 
-**Default Wargear (Included in Base Cost):** Bolter, Reclaimed autogun, Scorpius missile launcher
+**Default Wargear (Included in Base Cost):** Bolter, Scorpius missile launcher
 
 #### Equipment Options & Paid Upgrades
 * **Dozer blade**: +5 pts (max 1)
 * **Hunter-killer missile**: +5 pts (max 1) — *Grants: Armourbane, Limited (1)*
 * **Searchlight**: +5 pts (max 1)
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pintle Weapons] **Combi-bolter**: +5 pts
 * [Legion Pintle Weapons] **Havoc launcher**: +5 pts — *Grants: Blast (3"), Stun (1)*
 * [Legion Pintle Weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -8502,32 +6115,8 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Pintle #2] **Asphyx bolter**: +3 pts (max 1) — *Grants: Rending (6+)*
 * [Pintle #2] **Combi-bolter**: +5 pts
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8549,14 +6138,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Scout** | Infantry (Light, Skirmish) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 7 | 7 | 7 | 7 | 4+ | - |
 | **Scout Sergeant** | Infantry (Sergeant, Light, Skirmish) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 2 | 8 | 7 | 7 | 7 | 4+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Infiltrate (9), Move Through Cover, Pistol, Support Unit (2)
+**Base Special Rules:** Blast (3"), Detonation, Infiltrate (9), Move Through Cover, Pistol, Support Unit (2)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
 * [Legion Combi-weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -8585,24 +6172,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have melta bombs selected for it for +10 Points.] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -8619,13 +6188,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Scout**: +12 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8672,15 +6235,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Seeker** | Infantry (Skirmish) | 7 | 4 | 5 | 4 | 4 | 1 | 4 | 1 | 7 | 8 | 7 | 7 | 3+ | - |
 | **Seeker Sergeant** | Infantry (Sergeant, Skirmish) | 7 | 4 | 5 | 4 | 4 | 1 | 4 | 1 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Infiltrate (9), Pistol, Precision (4+), Shot Selector, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Infiltrate (9), Pistol, Precision (4+), Shot Selector, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Kraken bolter, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Kraken bolter
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: 0 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
 * [Legion Combi-weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -8711,24 +6272,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [May exchange kraken bolter for:] **Kraken bolter w/ bayonet**: 0 pts — *Grants: Kraken bolter, Precision (4+), Shot Selector, Bayonet*
 * [May exchange kraken bolter for:] **Kraken bolter w/ chain bayonet**: 0 pts — *Grants: Kraken bolter, Precision (4+), Shot Selector, Chain bayonet*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -8745,13 +6288,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Seeker**: +18 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8771,7 +6308,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Sicaran** | Vehicle | 14 | 4 | 13 | 12 | 12 | 6 | - |  |
 
-**Base Special Rules:** Breaching (6+), Doomed Heroics (X), Heavy (FP), Rapid Tracking, Skyfire
+**Base Special Rules:** Breaching (6+), Heavy (FP), Rapid Tracking, Skyfire
 
 **Default Wargear (Included in Base Cost):** Heavy bolter, Twin accelerator autocannon
 
@@ -8796,26 +6333,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legiones Decurion] **Decurion Lanius**: +25 pts — *Grants: Brutal Enforcement, Breaching (6+)*
 * [Legiones Decurion] **Decurion Locus**: +30 pts — *Grants: Locus Strike, Augury scanner*
 * [Legiones Decurion] **Decurion Sagittar**: +30 pts — *Grants: Heavy (FP), Breaching (6+), Overload (1), Augury scanner*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Turret] **Punisher rotary cannon**: +10 pts — *Grants: Ordnance (FP), Suppressive (2)*
 * [Turret] **Omega plasma array**: +25 pts — *Grants: Omega plasma array (Sustained), Omega plasma array (Maximal), Blast (5") (Maximal), Breaching (5+) (Sustained)*
 * [Turret] **Arcus missile launcher**: +40 pts — *Grants: Arcus missile launcher (Arcus), Arcus missile launcher (Skyspear), Arcus missile launcher (Pyrax), Arcus missile launcher (Neutron-flux)*
@@ -8839,7 +6356,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Sicaran Venator** | Vehicle | 14 | 4 | 13 | 12 | 12 | 6 | - |  |
 
-**Base Special Rules:** Armourbane, Doomed Heroics (X), Explodes (5+), Heavy (FP), Ordnance (D), Shock (Suppressed)
+**Base Special Rules:** Armourbane, Explodes (5+), Heavy (FP), Ordnance (D), Shock (Suppressed)
 
 **Default Wargear (Included in Base Cost):** Heavy bolter, Neutron beam laser
 
@@ -8860,26 +6377,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sponson Weapons] **Heavy Flamers**: 0 pts — *Grants: Heavy flamer, Template, Panic (1)*
 * [Legion Sponson Weapons] **Volkite Culverin**: +10 pts — *Grants: Deflagrate (6), Heavy (FP)*
 * [Legion Sponson Weapons] **Lascannon**: +20 pts — *Grants: Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8900,15 +6397,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Siege Breaker** | Infantry (Command, Heavy) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (5+), Detonation, Doomed Heroics (X), Panic (3), Pistol, Poisoned (3+)
+**Base Special Rules:** Blast (3"), Breaching (5+), Detonation, Panic (3), Pistol, Poisoned (3+)
 
-**Default Wargear (Included in Base Cost):** Augury scanner, Bolt pistol, Cognis-signum, Frag grenades, Krak grenades, Phosphex bombs, Reclaimed autogun, Thunder hammer
+**Default Wargear (Included in Base Cost):** Augury scanner, Bolt pistol, Cognis-signum, Frag grenades, Krak grenades, Phosphex bombs, Thunder hammer
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -8919,24 +6414,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [May exchange bolt pistol for:] **Disintegrator pistol**: +5 pts — *Grants: Pistol, Overload (1)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Forge-crafted thunder hammer**: +10 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
@@ -8944,12 +6421,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -8971,7 +6442,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Siege Breaker** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Augury scanner, Cognis-signum, Combi-bolter
 
@@ -8986,24 +6457,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Combi-weapons] **Combi-plasma**: +10 pts — *Grants: Bolter (Primary), Plasma gun (Secondary), Combi, Limited (1)*
 * [Legion Combi-weapons] **Combi-volkite**: +10 pts — *Grants: Bolter (Primary), Volkite charger (Secondary), Combi, Deflagrate (5)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Thunder hammer**: 0 pts (max 1)
 * [Options] **Forge-crafted thunder hammer**: +10 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
@@ -9012,8 +6465,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter exchanged for] **Volkite charger**: 0 pts (max 1) — *Grants: Deflagrate (5)*
@@ -9037,14 +6488,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Siege Breaker with Jump Pack** | Infantry (Command, Heavy, Antigrav) | 12 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 9 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Doomed Heroics (X), Panic (3), Pistol, Poisoned (3+)
+**Base Special Rules:** Blast (3"), Breaching (5+), Bulky (2), Deep Strike, Detonation, Panic (3), Pistol, Poisoned (3+)
 
-**Default Wargear (Included in Base Cost):** Augury scanner, Bolt pistol, Cognis-signum, Frag grenades, Krak grenades, Phosphex bombs, Reclaimed autogun, Thunder hammer
+**Default Wargear (Included in Base Cost):** Augury scanner, Bolt pistol, Cognis-signum, Frag grenades, Krak grenades, Phosphex bombs, Thunder hammer
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -9053,24 +6502,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Inferno Pistol**: +10 pts — *Grants: Melta (3), Pistol*
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Forge-crafted thunder hammer**: +10 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
@@ -9078,15 +6509,9 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its bolt pistol exchanged for] **Disintegrator pistol**: +5 pts (max 1) — *Grants: Pistol, Overload (1)*
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9163,24 +6588,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Hull (Left)] **Twin lascannon**: 0 pts (max 2) — *Grants: Heavy (D), Armourbane*
 * [Hull (Right)] **Gravis heavy bolter battery**: 0 pts (max 2) — *Grants: Suppressive (2)*
 * [Hull (Right)] **Twin lascannon**: 0 pts (max 2) — *Grants: Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9196,7 +6603,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Spartan** | Vehicle (Transport) | 10 | 4 | 14 | 14 | 14 | 10 | 26 | This Model has Access Points on both Side Facings and the Front Facing. |
 
-**Base Special Rules:** Armourbane, Assault Vehicle, Auto-Repair (4+), Doomed Heroics (X)
+**Base Special Rules:** Armourbane, Assault Vehicle, Auto-Repair (4+)
 
 **Default Wargear (Included in Base Cost):** Lascannon array, Twin heavy bolter, Two Sponson Mounted lascannon arrays
 
@@ -9217,26 +6624,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted Gravis heavy bolter batteries**: 0 pts — *Grants: Gravis heavy bolter battery, Suppressive (2)*
 * [Legion Super-heavy Sponsons] **Two Sponson Mounted laser destroyers**: 0 pts — *Grants: Laser destroyer, Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9276,24 +6663,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9316,32 +6685,14 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Storm Eagle** | Vehicle (Stable, Transport, Flyer) | 18 | 4 | 12 | 12 | 12 | 6 | 16 | This Model has Access Points on all Facings |
 
-**Base Special Rules:** Armourbane, Assault Vehicle, Blast (5"), Doomed Heroics (X), Limited (1)
+**Base Special Rules:** Armourbane, Assault Vehicle, Blast (5"), Limited (1)
 
 **Default Wargear (Included in Base Cost):** Tempest rocket, Twin heavy bolter, Vengeance launcher
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
 * [Nose] **Cyclone missile launcher**: +10 pts — *Grants: Cyclone missile launcher (Flak), Cyclone missile launcher (Krak), Cyclone missile launcher (Frag), Heavy RS (Frag)*
 * [Nose] **Twin multi-melta**: +15 pts — *Grants: Melta (8), Heavy (RS)*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Wing Mounts] **Hunter-killer missile**: +15 pts — *Grants: Armourbane, Limited (1)*
 * [Wing Mounts] **Twin lascannon**: +30 pts — *Grants: Heavy (D), Armourbane*
 
@@ -9360,14 +6711,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Legionary** | Infantry | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 7 | 7 | 7 | 7 | 3+ | - |
 | **Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 8 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Clone, Detonation, Doomed Heroics (X), Fury of the Legion, Line (2), Loot the Dead (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Fury of the Legion, Line (2), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Bolt Pistol] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Bolter] **Bolter**: 0 pts (max 1)
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
@@ -9402,24 +6751,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Asphyx bolter**: +3 pts — *Grants: Rending (6+)*
 * [May take one of the following:] **Bayonet**: +1 pts
 * [May take one of the following:] **Chain bayonet**: +2 pts — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Options] **Vexilla**: +10 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
@@ -9438,13 +6769,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Legionary**: +10 pts (max 19)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9465,15 +6790,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 8 | 7 | 7 | 7 | 3+ | - |
 | **Legionary** | Infantry | 7 | 4 | 4 | 4 | 4 | 1 | 4 | 1 | 7 | 7 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Panic (1), Pistol, Shred (6+), Template
+**Base Special Rules:** Blast (3"), Detonation, Panic (1), Pistol, Shred (6+), Template
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Flamer, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Flamer, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Forge-crafted flamer**: +10 pts (max 1) — *Grants: Template, Panic (1)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
 * [Legion Equipment] **Nuncio-vox**: +10 pts (max 1)
 * [Legion Sergeant Melee Weapons (no chainsword)] **Chainaxe**: 0 pts — *Grants: Shred (6+)*
@@ -9497,24 +6820,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Special Weapons List] **Æther-fire blaster**: 0 pts — *Grants: Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [Options] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
 * [Options] **Vexilla**: +10 pts (max 1)
@@ -9534,13 +6839,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Legionary**: +8 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9560,30 +6859,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Tarantula Sentry Gun** | Vehicle | - | 4 | 10 | 10 | 10 | 2 | - |  |
 
-**Base Special Rules:** Automated Fire Protocols, Doomed Heroics (X), Expendable (3), Independent Sentries, Infiltrate (9)
+**Base Special Rules:** Automated Fire Protocols, Expendable (3), Independent Sentries, Infiltrate (9)
 
 **Default Wargear (Included in Base Cost):** Twin heavy bolter
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Hyperios missile launcher**: +15 pts — *Grants: Rapid Tracking, Skyfire*
 * [Options] **Orias frag missile**: +15 pts — *Grants: Blast (5"), Barrage (3), Limited (1)*
 * [Options] **Twin volkite culverin**: +15 pts — *Grants: Deflagrate (6), Heavy (FP)*
@@ -9609,7 +6890,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Tartaros Chosen** | Infantry | 7 | 5 | 4 | 4 | 5 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 | **Tartaros Chosen Champion** | Infantry (Champion, Sergeant) | 7 | 5 | 4 | 4 | 5 | 2 | 4 | 4 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Implacable Advance
+**Base Special Rules:** Bulky (2), Implacable Advance
 
 **Default Wargear (Included in Base Cost):** Combi-bolter
 
@@ -9633,24 +6914,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
 * [May exchange combi-bolter for:] **Volkite charger**: 0 pts — *Grants: Deflagrate (5)*
 * [May exchange combi-bolter for:] **Legion standard**: +20 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -9668,8 +6931,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Tartaros Chosen**: +40 pts (max 9)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -9687,7 +6948,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Tartaros Terminator** | Infantry | 7 | 4 | 4 | 4 | 5 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 | **Tartaros Terminator Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 5 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Aberrant, Bulky (2), Clone, Doomed Heroics (X), Implacable Advance, Loot the Dead (X), Vanguard (3)
+**Base Special Rules:** Bulky (2), Implacable Advance, Vanguard (3)
 
 **Default Wargear (Included in Base Cost):** Combi-bolter
 
@@ -9714,24 +6975,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have its combi-bolter exchanged for] **Forge-crafted heavy flamer**: +15 pts — *Grants: Template, Panic (2)*
 * [May have its combi-bolter exchanged for] **Reaper autocannon**: +15 pts (max 1) — *Grants: Heavy (FP), Breaching (6+)*
 * [May have its power weapon exchanged for] **Chainfist**: +10 pts (max 1) — *Grants: Shred (6+), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -9748,8 +6991,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [The Tartaros Terminator Sergeant in this Unit may have one grenade harness selected for it for +5 Points.] **Grenade harness**: +5 pts (max 1) — *Grants: Limited (1), Blast (3")*
 * [Unit Size / Additional Models] **Additional Tartaros Terminator**: +30 pts (max 9)
 
@@ -9768,7 +7009,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Tartaros Terminator** | Infantry | 7 | 4 | 4 | 4 | 5 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 | **Tartaros Terminator Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 5 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 2+ | 5+ |
 
-**Base Special Rules:** Aberrant, Bulky (2), Clone, Doomed Heroics (X), Implacable Advance, Loot the Dead (X), Vanguard (3)
+**Base Special Rules:** Bulky (2), Implacable Advance, Vanguard (3)
 
 **Default Wargear (Included in Base Cost):** Combi-bolter
 
@@ -9791,24 +7032,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
 * [May exchange combi-bolter for:] **Volkite charger**: 0 pts — *Grants: Deflagrate (5)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One in five may take] **Heavy flamer**: +5 pts — *Grants: Template, Panic (1)*
 * [One in five may take] **Plasma blaster**: +10 pts — *Grants: Plasma blaster (Sustained), Plasma blaster (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [One in five may take] **Reaper autocannon**: +15 pts — *Grants: Heavy (FP), Breaching (6+)*
@@ -9829,8 +7052,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Tartaros Terminator**: +30 pts (max 9)
 
 #### Unit-Specific Abilities & Cult Arcana
@@ -9847,16 +7068,14 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Techmarine** | Infantry (Specialist) | 7 | 4 | 4 | 4 | 4 | 2 | 4 | 2 | 7 | 7 | 7 | 8 | 2+ | - |
 
-**Base Special Rules:** Battlesmith (2), Blast (3"), Breaching (5+), Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Battlesmith (2), Blast (3"), Breaching (5+), Detonation, Pistol
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Power axe, Reclaimed autogun, Servo-arm
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Power axe, Servo-arm
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Cyber-familiar**: +10 pts (max 1)
 * **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -9865,36 +7084,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pistols] **Inferno Pistol**: +10 pts — *Grants: Melta (3), Pistol*
 * [Legion Pistols] **Æther-fire pistol**: +10 pts (max 1) — *Grants: Pistol, Breaching (6+)*
 * [May exchange bolt pistol for:] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -9915,30 +7110,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Termite** | Vehicle (Transport) | 6 | 4 | 12 | 12 | 10 | 5 | 12 | This Model has Access Points on both Side Facings |
 
-**Base Special Rules:** Blast (3"), Deep Strike, Doomed Heroics (X), Heavy (RS), Light Transport, Melta (3)
+**Base Special Rules:** Blast (3"), Deep Strike, Heavy (RS), Light Transport, Melta (3)
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Melta cutters, Two Pintle Mounted combi-bolters
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Pintle Weapons] **Two heavy flamers**: +5 pts — *Grants: Heavy flamer, Template, Panic (1)*
 * [Pintle Weapons] **Two Pintle Mounted twin volkite chargers**: +10 pts — *Grants: Twin volkite charger, Deflagrate (5)*
 
@@ -10016,24 +7193,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10060,24 +7219,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10114,26 +7255,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Sponson Weapons] **Heavy Flamers**: 0 pts — *Grants: Heavy flamer, Template, Panic (1)*
 * [Legion Sponson Weapons] **Volkite Culverin**: +10 pts — *Grants: Deflagrate (6), Heavy (FP)*
 * [Legion Sponson Weapons] **Lascannon**: +20 pts — *Grants: Heavy (D), Armourbane*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10155,15 +7276,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Veteran Legionary** | Infantry (Antigrav) | 12 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 | **Veteran Sergeant** | Infantry (Sergeant, Antigrav) | 12 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Bulky (2), Clone, Deep Strike, Detonation, Doomed Heroics (X), Loot the Dead (X), Pistol, Shred (6+), Vanguard (3)
+**Base Special Rules:** Blast (3"), Bulky (2), Deep Strike, Detonation, Pistol, Shred (6+), Vanguard (3)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pistols] **Hand flamer**: +5 pts — *Grants: Template, Pistol*
 * [Legion Pistols] **Plasma pistol**: +5 pts — *Grants: Plasma pistol (Sustained), Plasma pistol (Maximal), Breaching (6+) (Sustained), Breaching (5+) (Maximal)*
 * [Legion Pistols] **Volkite serpenta**: +5 pts — *Grants: Deflagrate (5), Pistol*
@@ -10186,24 +7305,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolt pistol for:] **Disintegrator pistol**: +5 pts — *Grants: Pistol, Overload (1)*
 * [May exchange chainsword for:] **Heavy chainaxe**: +5 pts (max 0) — *Grants: Shred (6+)*
 * [May exchange chainsword for:] **Heavy chainsword**: +5 pts (max 0) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Pair of lightning claws**: +10 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -10221,13 +7322,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Veteran Legionary**: +22 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10248,15 +7343,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Breacher Veteran** | Infantry (Heavy) | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | 5+ |
 | **Veteran Breacher Sergeant** | Infantry (Sergeant, Heavy) | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | 5+ |
 
-**Base Special Rules:** Aberrant, Blast (3"), Clone, Detonation, Doomed Heroics (X), Loot the Dead (X), Pistol, Vanguard (3)
+**Base Special Rules:** Blast (3"), Detonation, Pistol, Vanguard (3)
 
-**Default Wargear (Included in Base Cost):** Boarding shield, Bolt pistol, Bolter, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Boarding shield, Bolt pistol, Bolter, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Breacher Charges**: +10 pts (max 1)
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [For every five Models in this Unit, up to two Breacher Veterans in this Unit may each have their bolter exchanged for one of the following:] **Flamer**: +5 pts (max 1) — *Grants: Template, Panic (1)*
 * [For every five Models in this Unit, up to two Breacher Veterans in this Unit may each have their bolter exchanged for one of the following:] **Graviton gun**: +10 pts (max 1) — *Grants: Blast (3"), Breaching (6+), Shock (Pinned), Pinning (1)*
 * [For every five Models in this Unit, up to two Breacher Veterans in this Unit may each have their bolter exchanged for one of the following:] **Lascutter**: +10 pts (max 1) — *Grants: Lascutter (Ranged), Lascutter (Melee), Ordnance (D), Armourbane*
@@ -10287,24 +7380,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May have its bolter exchanged for one of the following:] **Forge-crafted power fist**: +25 pts
 * [May have its bolter exchanged for one of the following:] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [May have melta bombs selected for it for +10 Points.] **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One Breacher Veteran in this Unit may have one vexilla selected for it for +10 Points.] **Vexilla**: +10 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -10322,13 +7397,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Breacher Veteran**: +22 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10350,15 +7419,13 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Veteran Despoiler** | Infantry | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 | **Veteran Despoiler Sergeant** | Infantry (Sergeant) | 7 | 5 | 4 | 4 | 4 | 2 | 4 | 3 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Clone, Detonation, Doomed Heroics (X), Loot the Dead (X), Pistol, Shred (6+), Vanguard (3)
+**Base Special Rules:** Blast (3"), Detonation, Pistol, Shred (6+), Vanguard (3)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
 * **Melta bombs**: +10 pts (max 1) — *Grants: Armourbane, Detonation*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Equipment Options] **Vexilla**: +10 pts (max 1)
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
 * [Legion Equipment] **Nuncio-vox**: +10 pts (max 1)
@@ -10387,24 +7454,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolt pistol for:] **Combat shield**: +2 pts
 * [May exchange bolt pistol for:] **Disintegrator pistol**: +5 pts (max 0) — *Grants: Pistol, Overload (1)*
 * [May exchange bolt pistol for:] **Disintegrator pistol**: +5 pts — *Grants: Pistol, Overload (1)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -10421,13 +7470,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Veteran Despoiler**: +18 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10448,14 +7491,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Support Veteran** | Infantry | 7 | 4 | 4 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | - |
 | **Veteran Support Sergeant** | Infantry (Sergeant) | 7 | 4 | 4 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Implacable Advance, Pistol, Shred (6+), Support Unit (1)
+**Base Special Rules:** Blast (3"), Detonation, Implacable Advance, Pistol, Shred (6+), Support Unit (1)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Every Model in this Unit must have one of the following selected for it:] **Disintegrator blaster**: +10 pts (max 1) — *Grants: Overload (1)*
 * [Every Model in this Unit must have one of the following selected for it:] **Heavy disintegrator**: +15 pts (max 1) — *Grants: Overload (1), Heavy (FP)*
 * [Legion Equipment] **Augury scanner**: +10 pts (max 1)
@@ -10492,24 +7533,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Special Weapons] **Æther-fire blaster**: +15 pts — *Grants: Breaching (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [One Support Veteran in this Unit may have one vexilla selected for it for +10 Points.] **Vexilla**: +10 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -10527,13 +7550,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Support Veteran**: +20 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10554,14 +7571,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | **Veteran Legionary** | Infantry | 7 | 4 | 5 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | - |
 | **Veteran Sergeant** | Infantry (Sergeant) | 7 | 4 | 5 | 4 | 4 | 2 | 4 | 2 | 8 | 8 | 7 | 7 | 3+ | - |
 
-**Base Special Rules:** Aberrant, Blast (3"), Clone, Detonation, Doomed Heroics (X), Line (1), Loot the Dead (X), Pistol, Shred (6+)
+**Base Special Rules:** Blast (3"), Detonation, Line (1), Pistol, Shred (6+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Bolter, Chainsword, Frag grenades, Krak grenades
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [1-5 may exchange their bolter for:] **Disintegrator blaster**: +10 pts — *Grants: Overload (1)*
 * [1-5 may exchange their bolter for:] **Heavy disintegrator**: +15 pts — *Grants: Overload (1), Heavy (FP)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
@@ -10621,24 +7636,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [May exchange bolter for:] **Disintegrator rifle**: +5 pts — *Grants: Overload (1)*
 * [May have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [May have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Options] **Vexilla**: +10 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
@@ -10656,13 +7653,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Unit Size / Additional Models] **Additional Veteran Legionary**: +15 pts (max 9)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10682,46 +7673,20 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Vigilator** | Infantry (Command) | 7 | 4 | 7 | 4 | 4 | 3 | 5 | 3 | 9 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Breaching (5+), Detonation, Doomed Heroics (X), Heavy (D), Infiltrate (9), Pinning (1), Pistol, Precision (4+)
+**Base Special Rules:** Blast (3"), Breaching (5+), Detonation, Heavy (D), Infiltrate (9), Pinning (1), Pistol, Precision (4+)
 
-**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Nemesis rifle, Reclaimed autogun
+**Default Wargear (Included in Base Cost):** Bolt pistol, Frag grenades, Krak grenades, Nemesis rifle
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
 * [May exchange bolt pistol for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Prosperine Arcana] **Athanaean**: +10 pts — *Grants: Clarity, Emanation of Dread, Panic (1)*
 * [Prosperine Arcana] **Corvidae**: +10 pts — *Grants: Paths of Consequence, Fated Shots*
 * [Prosperine Arcana] **Osiraean**: +10 pts — *Grants: Psychometry, Machine Empathy*
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10746,7 +7711,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Vindicator Siege Tank** | Vehicle | 10 | 4 | 13 | 13 | 10 | 6 | - |  |
 
-**Base Special Rules:** Blast (3"), Breaching (5+), Doomed Heroics (X), Ordnance (D), Stun (1)
+**Base Special Rules:** Blast (3"), Breaching (5+), Ordnance (D), Stun (1)
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Demolisher cannon
 
@@ -10765,26 +7730,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
 * [Main gun] **Magna laser destroyer**: +20 pts — *Grants: Armourbane, Ordnance (D)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10845,14 +7790,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Warmonger** | Infantry (Command) | 7 | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 9 | 8 | 8 | 8 | 2+ | 5+ |
 
-**Base Special Rules:** Blast (3"), Detonation, Doomed Heroics (X), Pistol
+**Base Special Rules:** Blast (3"), Detonation
 
-**Default Wargear (Included in Base Cost):** Bolter, Frag grenades, Krak grenades, Reclaimed autogun, Ætheric Juncture Splicer
+**Default Wargear (Included in Base Cost):** Bolter, Frag grenades, Krak grenades, Ætheric Juncture Splicer
 
 #### Equipment Options & Paid Upgrades
 * **Cult Arcana**: 0 pts (max 0) — *Grants: Psyker*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Combi-weapons] **Combi-bolter**: +5 pts
 * [Legion Combi-weapons] **Combi-disintegrator**: +10 pts — *Grants: Bolter (Primary), Disintegrator (Secondary), Combi, Overload (1)*
 * [Legion Combi-weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -10884,24 +7827,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Officer Wargear] **Forge-crafted power fist**: +25 pts (max 1)
 * [Legion Officer Wargear] **Forge-crafted thunder hammer**: +25 pts (max 1)
 * [Legion Specific Upgrade] **Drakenscale**: +10 pts (max 1)
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -10918,8 +7843,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [This Model may have its bolt pistol exchanged for] **Bolt pistol**: 0 pts (max 1) — *Grants: Pistol*
 * [This Model may have its bolt pistol exchanged for] **Asphyx pistol**: +2 pts — *Grants: Pistol, Rending (6+)*
 * [This Model may have its bolter and bolt pistol exchanged for] **Pair of lightning claws**: +20 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
@@ -10928,10 +7851,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [This Model may have melta bombs selected for it for +5 Points.] **Melta bombs**: +5 pts (max 1) — *Grants: Armourbane, Detonation*
 * [This Model with a bolter may have one of the following selected for it:] **Bayonet**: +1 pts (max 1)
 * [This Model with a bolter may have one of the following selected for it:] **Chain bayonet**: +2 pts (max 1) — *Grants: Shred (6+)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -10952,7 +7871,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Cataphractii Warmonger** | Infantry (Command, Heavy) | 6 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | 8 | 8 | 8 | 2+ | 4+ |
 
-**Base Special Rules:** Bulky (2), Doomed Heroics (X), Implacable Advance, Slow and Purposeful
+**Base Special Rules:** Bulky (2), Implacable Advance, Slow and Purposeful
 
 **Default Wargear (Included in Base Cost):** Combi-bolter, Ætheric Juncture Splicer
 
@@ -10973,24 +7892,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Terminator Melee Weapons] **Thunder hammer**: +10 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted power fist**: +20 pts
 * [Legion Terminator Melee Weapons] **Forge-crafted thunder hammer**: +20 pts
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Power Weapon] **Power axe**: +10 pts (max 1) — *Grants: Breaching (5+)*
 * [Power Weapon] **Power lance**: +10 pts (max 1) — *Grants: Precision (6+)*
 * [Power Weapon] **Power maul**: +10 pts (max 1) — *Grants: Breaching (6+)*
@@ -11007,8 +7908,6 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Prosperine Arcana] **Pavoni**: +10 pts — *Grants: Stoneform, Bloodboil, Poisoned (2+)*
 * [Prosperine Arcana] **Pyrae**: +10 pts — *Grants: Inferno Shield, Burning Grasp, Critical Hit (6+), Armourbane*
 * [Prosperine Arcana] **Raptora**: +10 pts — *Grants: Kine Shield, Crushing Force, Armourbane, Shrouded (4+)*
-* [Shattered Legion Armoury Selection] **Emperor’s Children**: 0 pts (max 1)
-* [Shattered Legion Armoury Selection] **Thousand Sons**: 0 pts (max 1)
 * [Terminator Armour] **Cataphractii**: 0 pts
 * [Terminator Armour] **Tartaros**: 0 pts
 * [This Model may have its combi-bolter and power weapon exchanged for] **Pair of lightning claws**: +5 pts (max 1) — *Grants: Breaching (6+), Rending (6+)*
@@ -11032,17 +7931,15 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Whirlwind** | Vehicle | 10 | 4 | 12 | 11 | 10 | 5 | - |  |
 
-**Base Special Rules:** Barrage (1), Blast (5"), Pistol, Stun (1)
+**Base Special Rules:** Barrage (1), Blast (5"), Stun (1)
 
-**Default Wargear (Included in Base Cost):** Bolter, Reclaimed autogun, Smoke Launchers, Whirlwind missile launcher
+**Default Wargear (Included in Base Cost):** Bolter, Smoke Launchers, Whirlwind missile launcher
 
 #### Equipment Options & Paid Upgrades
 * **Dozer blade**: +5 pts (max 1)
 * **Hunter-killer missile**: +5 pts (max 1) — *Grants: Armourbane, Limited (1)*
 * **Searchlight**: +5 pts (max 1)
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [1 in 3 may take] **Reclaimed heavy stubber**: 0 pts (max 1) — *Grants: Suppressive (0)*
-* [1 in 3 may take] **Reclaimed melee weapon**: 0 pts (max 1) — *Grants: Rending (6+)*
 * [Legion Pintle Weapons] **Combi-bolter**: +5 pts
 * [Legion Pintle Weapons] **Havoc launcher**: +5 pts — *Grants: Blast (3"), Stun (1)*
 * [Legion Pintle Weapons] **Combi-flamer**: +10 pts — *Grants: Bolter (Primary), Flamer (Secondary), Panic (1), Template*
@@ -11052,29 +7949,7 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 * [Legion Pintle Weapons] **Heavy bolter**: +10 pts — *Grants: Heavy (FP)*
 * [Legion Pintle Weapons] **Heavy flamer**: +10 pts — *Grants: Template, Panic (1)*
 * [Legion Pintle Weapons] **Multi-melta**: +25 pts — *Grants: Melta (8), Heavy (RS)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 * [Pintle #2] **Asphyx bolter**: +3 pts (max 1) — *Grants: Rending (6+)*
-* [Weapons of Desperation] **Reclaimed Shotgun**: 0 pts (max 1) — *Grants: Stun (0)*
-* [Weapons of Desperation] **Reclaimed autopistol**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed lasgun**: 0 pts (max 1) — *Grants: Pistol*
-* [Weapons of Desperation] **Reclaimed laspistol**: 0 pts (max 1) — *Grants: Pistol*
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Description |
@@ -11099,30 +7974,12 @@ This Prime Advantage can only be selected once per Army. A Model selected to fil
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Xiphon Interceptor** | Vehicle (Flyer) | 20 | 4 | 11 | 11 | 11 | 5 | - |  |
 
-**Base Special Rules:** Armourbane, Doomed Heroics (X), Heavy (D)
+**Base Special Rules:** Armourbane, Heavy (D)
 
 **Default Wargear (Included in Base Cost):** Rotary missile launcher, Twin lascannon
 
 #### Equipment Options & Paid Upgrades
 * **Armatus Necrotechnika**: +10 pts (max 1) — *Grants: Auto-Repair (5+)*
-* [Mutable Tactics] **Bound in Blood**: 0 pts (max 0)
-* [Mutable Tactics] **Emperor’s Children: Unparalleled Skill**: 0 pts (max 1) — *Grants: Unparalleled Skill*
-* [Mutable Tactics] **Thousand Sons: Conjured Illusions**: 0 pts (max 1) — *Grants: Conjured Illusions*
-* [Oath(s) of Moment] **Alone and Forgotten**: 0 pts (max 1)
-* [Oath(s) of Moment] **An Eternity of War**: 0 pts (max 1)
-* [Oath(s) of Moment] **In Disgrace all are Equal**: 0 pts (max 1)
-* [Oath(s) of Moment] **Only in Death does  Duty End**: 0 pts (max 1) — *Grants: Only in Death does Duty End*
-* [Oath(s) of Moment] **Panoply of Old - Thousand Sons**: 0 pts (max 1) — *Grants: Panoply of Old*
-* [Oath(s) of Moment] **Pride is our Armour**: 0 pts (max 1)
-* [Oath(s) of Moment] **Reapers of Lives**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Blade of the Just**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Broken Helix**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Eternal Vendetta**: 0 pts (max 1) — *Grants: Hatred (X)*
-* [Oath(s) of Moment] **The Flesh is Weak**: 0 pts (max 1) — *Grants: Augmetic Transport Bay, Linked Cogitator Units*
-* [Oath(s) of Moment] **The Legacy of Nikaea**: 0 pts (max 1) — *Grants: Malignant, Warp Torrent - Torrent, Warp Torrent - Malignant, Deflagrate (5)*
-* [Oath(s) of Moment] **The Spoils of Victory**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Taint of the Xenos**: 0 pts (max 1)
-* [Oath(s) of Moment] **The Weapons of Desperation**: 0 pts (max 1)
 
 #### Unit-Specific Abilities & Cult Arcana
 | Name | Summary | Trigger | Cost | Target | Process |

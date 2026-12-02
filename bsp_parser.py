@@ -25,7 +25,28 @@ logging.basicConfig(
 )
 logger = logging.getLogger("bsp_parser")
 
+EXACT_EXCLUDED_NAMES = {"clone"}
+META_NOISE_UPGRADES = {
+    "cult arcana", "legiones astartes", "legion trait", "legion traits",
+    "faction trait", "allegiance", "rite of war", "army configuration",
+    "prime unit", "logistical benefit",
+}
+META_NOISE_GROUPS = {
+    "high command detachment choice", "mutable tactics",
+    "oath(s) of moment", "oath of moment", "oaths of moment",
+}
+
 OTHER_LEGION_TERMS = {
+    # Blackshields & Shattered Legions purge (v4.4)
+    "blackshield", "shattered legion", "mutable tactics",
+    "oath(s) of moment", "oath of moment", "oaths of moment",
+    "doomed heroics", "reclaimed ", "weapons of desperation",
+    "broken helix", "flesh is weak", "loot the dead",
+    "panoply of old", "alone and forgotten", "eternity of war",
+    "in disgrace all are equal", "only in death does",
+    "pride is our armour", "reapers of lives", "blade of the just",
+    "bound in blood", "taint of the xenos", "chymeriae",
+    "aberrant", "pariah",
     "gorgon", "caedere", "barb-hook", "excoriator", "meteor hammer", "falax",
     "alchem", "banestrike", "vigil pattern", "solarite", "iliastus",
     "argyrum", "legatine axe", "mantle of ultramar", "artificia kill-switch",
@@ -351,7 +372,9 @@ class BSDataParser:
         return text.strip()
 
     def is_other_legion_item(self, name: str) -> bool:
-        nl = name.lower()
+        nl = name.lower().replace("\u2019", "'").replace("\u2018", "'").strip()
+        if nl in EXACT_EXCLUDED_NAMES:
+            return True
         for ol in self.excluded_legions:
             if ol in nl:
                 return True
@@ -1312,6 +1335,15 @@ class BSDataParser:
                 upg_obj["default"] = True
             if u.grants:
                 upg_obj["grants"] = u.grants
+            _uname_l = str(upg_obj.get("name") or "").strip().lower()
+            _ugrp_l = str(upg_obj.get("group") or "").strip().lower()
+            _upts = float(upg_obj.get("pts") or 0)
+            if self.is_other_legion_item(_uname_l) or self.is_other_legion_item(_ugrp_l):
+                continue
+            if _ugrp_l in META_NOISE_GROUPS:
+                continue
+            if _upts == 0 and _uname_l in META_NOISE_UPGRADES:
+                continue
             clean_upgrades.append(upg_obj)
 
         clean_add_models: List[Dict[str, Any]] = []
@@ -1591,6 +1623,69 @@ class BSDataParser:
         def _clean_ref(sref: str) -> str:
             return sref.replace("*(Source: ", "").replace("*(", "").replace(")*", "").strip()
 
+        # Extract Prime Unit Benefits (Common + Target Legion) for List Forge (v4.4)
+        prime_benefits: List[Dict[str, Any]] = []
+        _seen_pb: Set[str] = set()
+        def _pb_text_from_node(node: Dict[str, Any]) -> str:
+            parts: List[str] = []
+            d = self.clean_text(str(node.get("description") or ""))
+            if d:
+                parts.append(d)
+            for r in get_dict_list(node, "rules", "sharedRules"):
+                rd = self.clean_text(str(r.get("description") or ""))
+                if rd and rd not in parts:
+                    parts.append(rd)
+            for p in get_dict_list(node, "profiles", "sharedProfiles"):
+                chars = self.extract_characteristics(p)
+                txt = " ".join(v for v in chars.values() if v and v != "-")
+                if txt and txt not in parts:
+                    parts.append(txt)
+            for il in get_dict_list(node, "infoLinks"):
+                tid = str(il.get("targetId") or "")
+                if tid in self.rules_by_id and self.rules_by_id[tid].description:
+                    rd = self.rules_by_id[tid].description
+                    if rd not in parts:
+                        parts.append(rd)
+                elif tid in self.profiles_by_id:
+                    txt = " ".join(v for v in self.profiles_by_id[tid].characteristics.values() if v and v != "-")
+                    if txt and txt not in parts:
+                        parts.append(txt)
+            return " ".join(parts).strip()
+
+        for _grp in self.groups_by_id.values():
+            _gname = str(_grp.get("name") or "").strip()
+            if not any(k in _gname.lower() for k in ("prime benefit", "prime advantage")):
+                continue
+            if self.is_other_legion_item(_gname):
+                continue
+            _pb_nodes = []
+            for _se in get_dict_list(_grp, "selectionEntries"):
+                _pb_nodes.append((_se, _se))
+            for _el in get_dict_list(_grp, "entryLinks"):
+                _tid = str(_el.get("targetId") or "")
+                _tgt = self.entries_by_id.get(_tid)
+                if _tgt:
+                    _pb_nodes.append((_el, _tgt))
+            for _link_node, _tgt_node in _pb_nodes:
+                _pname = str(_link_node.get("name") or _tgt_node.get("name") or "").strip()
+                if not _pname or self.is_other_legion_item(_pname) or _pname.lower() in _seen_pb:
+                    continue
+                _seen_pb.add(_pname.lower())
+                _pts = int(self.extract_pts(_link_node) or self.extract_pts(_tgt_node))
+                _desc = _pb_text_from_node(_tgt_node) or _pb_text_from_node(_link_node)
+                _sref = _clean_ref(self.format_source_ref(_tgt_node) or self.format_source_ref(_link_node))
+                _entry: Dict[str, Any] = {
+                    "id": re.sub(r"[^a-z0-9]+", "_", _pname.lower()).strip("_"),
+                    "name": _pname,
+                    "pts": _pts,
+                    "group": _gname,
+                    "desc": _desc,
+                }
+                if _sref:
+                    _entry["ref"] = _sref
+                prime_benefits.append(_entry)
+        prime_benefits.sort(key=lambda x: x["name"])
+
         weapons_dict: Dict[str, Dict[str, Any]] = {}
         wargear_dict: Dict[str, Dict[str, Any]] = {}
         rules_dict: Dict[str, Dict[str, Any]] = {}
@@ -1657,7 +1752,7 @@ class BSDataParser:
                 "system": "Horus Heresy 3rd Edition",
                 "system_slug": "horus_heresy_3e",
                 "faction": self.legion,
-                "parser_version": "4.3",
+                "parser_version": "4.4",
                 "generated_at": datetime.now(timezone.utc).isoformat(),
                 "errata_applied": self.applied_patches_log,
             },
@@ -1673,6 +1768,7 @@ class BSDataParser:
             "weapons_dict": weapons_dict,
             "wargear_dict": wargear_dict,
             "rules_dict": rules_dict,
+            "prime_benefits": prime_benefits,
         }
 
         catalog_json_path = self.output_dir / "roster_catalog.json"
@@ -1719,7 +1815,7 @@ def main() -> None:
     size_kb = catalog_file.stat().st_size / 1024 if catalog_file.exists() else 0
 
     print(
-        f"\n[SUCCESS] BSData v4.3 Compilation Complete:\n"
+        f"\n[SUCCESS] BSData v4.4 Compilation Complete:\n"
         f"  - JSON Catalog  : {catalog_file} ({size_kb:.1f} KB)\n"
         f"  - Units Indexed : {units_cnt:,} units across Armoury & {args.legion}\n"
         f"  - Detachments   : {dets_cnt:,} Force Org charts with slot constraints\n"
